@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estud-IA · Estudiantes por comuna</title>
+<meta name="description" content="Mapa interactivo de la residencia de los estudiantes de Estud-IA por comuna y corregimiento de Medellín.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230b6e4f%27/%3E%3Cpath d=%27M16 6c-4 0-7 3-7 7 0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z%27 fill=%27white%27/%3E%3Ccircle cx=%2716%27 cy=%2713%27 r=%272.6%27 fill=%27%230b6e4f%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz@8..60&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --accent:#0b6e4f;
+  --color-fg:#14201b;--color-fg-muted:#56625c;--color-bg:#f6f7f5;--color-panel:#ffffff;--color-border-line:#dfe3df;
+  --font-anthropic-sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-anthropic-serif:"Source Serif 4",Georgia,serif;
+  --cds-font-size-caption:13px;--cds-font-size-body:16px;--cds-font-size-heading:19px;--cds-font-size-title:28px;--cds-font-weight-medium:600;
+  --cds-gap-xs:4px;--cds-gap-sm:10px;--cds-gap-md:16px;--cds-gap-lg:24px;--cds-gap-xl:36px;
+  --cds-pad-sm:10px;--cds-pad-md:16px;--cds-pad-lg:22px;--cds-radius:10px;
+  --cds-chart-grid:#e9ece9;--cds-text-secondary:#56625c;
+  --cds-surface-popover:#ffffff;--cds-border:#d5dad6;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.12)}
+@media (prefers-color-scheme:dark){:root{
+  --accent:#3ccf9a;
+  --color-fg:#e8eeea;--color-fg-muted:#9aa8a1;--color-bg:#0f1513;--color-panel:#161e1b;--color-border-line:#26312d;
+  --cds-chart-grid:#222c28;--cds-text-secondary:#9aa8a1;--cds-surface-popover:#1c2622;--cds-border:#2f3b36;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.5)}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.55 var(--font-anthropic-sans);overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:clamp(18px,4vw,44px) max(4vw,16px) 48px}
+.dash-select{appearance:none;-webkit-appearance:none;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background-color:var(--color-panel);color:var(--color-fg);padding:0 34px 0 12px;font-family:inherit;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2378847e' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+.dash-select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.dash-skeleton{background:linear-gradient(90deg,var(--cds-chart-grid),transparent,var(--cds-chart-grid));background-size:200% 100%;border-radius:var(--cds-radius)}
+@media (prefers-reduced-motion:no-preference){.dash-skeleton{animation:sk 1.4s linear infinite}@keyframes sk{to{background-position:-200% 0}}}
+.site-foot{margin-top:var(--cds-gap-lg);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+
+
+/* VOICE: sobrio, de informe para la Alcaldía
+   IDEA: un mapa de oficina de planeación con su ficha por comuna
+   PICTURE: el mapa coroplético de comunas y corregimientos
+   COLOUR and TYPE: tokens del tablero, una sola rampa de color
+   LAYOUT: mapa a la izquierda, ficha de la zona a la derecha; ranking debajo */
+.em{display:grid;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans)}
+.em-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.08;margin:0;text-wrap:balance}
+.em-lead{margin:6px 0 0;max-width:70ch;color:var(--color-fg)}
+.em-lead b{font-weight:var(--cds-font-weight-medium)}
+.em-muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.em-ctrl{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm) var(--cds-gap-md);align-items:end}
+.em-ctrl label{display:grid;gap:4px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.em-ctrl select{min-width:170px;min-height:40px;font-size:15px}
+.em-btn{min-height:40px;padding:0 14px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel);color:var(--color-fg);font:inherit;cursor:pointer}
+.em-btn:focus-visible,.em-row:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+.em-main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:var(--cds-gap-lg);align-items:start}
+@media(max-width:820px){.em-main{grid-template-columns:minmax(0,1fr)}}
+.em-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.em-card h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-sm)}
+.em-card h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-md) 0 6px}
+.em-map{position:relative;min-height:340px}
+.em-map svg{display:block;width:100%}
+.em-map path{cursor:pointer;stroke:var(--color-bg);stroke-width:1}
+.em-map path.on{stroke:var(--color-fg);stroke-width:2.2}
+.em-map text{pointer-events:none;font-size:11px;font-variant-numeric:tabular-nums;paint-order:stroke;stroke:var(--color-bg);stroke-width:3px;fill:var(--color-fg)}
+.em-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:8px 10px;font-size:13px;line-height:1.35;max-width:220px;z-index:2}
+.em-leg{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:var(--cds-font-size-caption);color:var(--cds-text-secondary)}
+.em-leg i{flex:0 1 180px;height:10px;border-radius:5px}
+.em-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--cds-gap-sm);margin:var(--cds-gap-sm) 0}
+.em-kpi{display:grid;gap:2px}
+.em-kpi b{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(22px,3vw,30px);font-variant-numeric:tabular-nums;line-height:1.1}
+.em-bars{display:grid;gap:5px}
+.em-bar{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 4.6em;gap:8px;align-items:center;font-size:13px}
+.em-bar .t{height:10px;background:var(--cds-chart-grid);border-radius:5px;overflow:hidden}
+.em-bar .t span{display:block;height:100%;border-radius:5px}
+.em-bar .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.em-bar.hi{font-weight:var(--cds-font-weight-medium)}
+.em-ind{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:var(--cds-gap-sm)}
+.em-ind div{display:grid;gap:2px;padding:8px 10px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}
+.em-ind b{font-size:20px;font-variant-numeric:tabular-nums;font-weight:var(--cds-font-weight-medium)}
+.em-two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:var(--cds-gap-lg);align-items:start}
+@media(max-width:820px){.em-two{grid-template-columns:minmax(0,1fr)}}
+.em-tbl{width:100%;border-collapse:collapse;font-size:14px}
+.em-tbl th{text-align:left;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);padding:6px 6px;border-bottom:1px solid var(--color-border-line)}
+.em-tbl td{padding:6px;border-bottom:1px solid var(--color-border-line)}
+.em-tbl .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.em-tbl .bar{width:30%}
+.em-tbl .bar span{display:block;height:8px;border-radius:4px}
+.em-row{cursor:pointer}
+.em-row:hover td{background:var(--cds-chart-grid)}
+.em-row.on td{font-weight:var(--cds-font-weight-medium)}
+.em-tag{color:var(--color-fg-muted);font-size:12px}
+.em-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:6px 0 0}
+.em details{font-size:14px;color:var(--color-fg-muted)}
+.em details summary{cursor:pointer;color:var(--color-fg)}
+
+</style>
+<script defer src="assets/d3.min.js"></script>
+<script defer src="assets/dash-lite.js"></script>
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<main class="wrap">
+<div class="em">
+  <header id="encabezado">
+    <h1 class="em-title">¿Dónde viven los estudiantes de Estud-IA?</h1>
+    <p class="em-lead"><b data-draw="t_top" data-source="resumen" data-field="top_comuna" data-row="0">—</b> es la zona con más estudiantes participantes (<b data-draw="t_toppct" data-source="resumen" data-field="top_pct" data-row="0">—</b> del total), y las cinco zonas con más participantes reúnen <b data-draw="t_top5" data-source="resumen" data-field="top5_pct" data-row="0">—</b> de los <b data-draw="t_total" data-source="resumen" data-field="total" data-row="0">—</b> estudiantes con comuna de residencia registrada.</p>
+    <p class="em-muted" data-draw="filtro">—</p>
+  </header>
+
+  <div class="em-ctrl" id="filtros">
+    <label>Capa
+      <select class="dash-select" id="f-capa" aria-label="Capa">
+        <option value="">Todas las capas</option>
+        <option value="C1">C1</option>
+        <option value="C2">C2</option>
+      </select>
+    </label>
+    <label>Línea de formación
+      <select class="dash-select" id="f-linea" aria-label="Línea de formación">
+        <option value="">Todas las líneas</option>
+        <option>Inteligencia artificial</option>
+        <option>Análisis de datos</option>
+        <option>Marketing digital</option>
+        <option>Programación</option>
+        <option>Ciberseguridad</option>
+        <option>Nube e infraestructura</option>
+      </select>
+    </label>
+    <label>Comuna o corregimiento
+      <select class="dash-select" id="f-comuna" aria-label="Comuna o corregimiento">
+        <option value="">Toda la ciudad</option>
+        <option value="1">1 · Popular</option>
+        <option value="2">2 · Santa Cruz</option>
+        <option value="3">3 · Manrique</option>
+        <option value="4">4 · Aranjuez</option>
+        <option value="5">5 · Castilla</option>
+        <option value="6">6 · Doce de Octubre</option>
+        <option value="7">7 · Robledo</option>
+        <option value="8">8 · Villa Hermosa</option>
+        <option value="9">9 · Buenos Aires</option>
+        <option value="10">10 · La Candelaria</option>
+        <option value="11">11 · Laureles-Estadio</option>
+        <option value="12">12 · La América</option>
+        <option value="13">13 · San Javier</option>
+        <option value="14">14 · El Poblado</option>
+        <option value="15">15 · Guayabal</option>
+        <option value="16">16 · Belén</option>
+        <option value="50">50 · San Sebastián de Palmitas</option>
+        <option value="60">60 · San Cristóbal</option>
+        <option value="70">70 · Altavista</option>
+        <option value="80">80 · San Antonio de Prado</option>
+        <option value="90">90 · Santa Elena</option>
+      </select>
+    </label>
+    <button type="button" class="em-btn" id="f-reset">Quitar filtros</button>
+  </div>
+
+  <div class="em-main">
+    <section class="em-card" id="mapa-card">
+      <h2>Estudiantes por comuna y corregimiento de residencia</h2>
+      <p class="em-note">Toque una zona para ver su ficha. Cuanto más intenso el color, más estudiantes.</p>
+      <div class="em-map dash-skeleton" id="mapa" data-draw="mapa" data-source="geo por_comuna"></div>
+    </section>
+
+    <aside class="em-card" id="ficha">
+      <h2 data-draw="sel_nombre" data-source="sel" data-field="nombre" data-row="0">—</h2>
+      <div class="em-kpis">
+        <div class="em-kpi"><span class="em-muted">Estudiantes</span><b data-draw="sel_est" data-source="sel" data-field="estudiantes" data-row="0">—</b></div>
+        <div class="em-kpi"><span class="em-muted">% del total</span><b data-draw="sel_pct" data-source="sel" data-field="pct" data-row="0">—</b></div>
+        <div class="em-kpi"><span class="em-muted">Puesto entre 21 zonas</span><b data-draw="sel_pos" data-source="sel" data-field="puesto" data-row="0">—</b></div>
+      </div>
+      <p class="em-note" id="aviso-pocos" hidden>Esta selección tiene menos de 30 estudiantes: lea los porcentajes del perfil con cautela.</p>
+
+      <h3 id="h-lineas">Línea de formación</h3>
+      <div class="em-bars" data-draw="lineas" data-source="lineas_sel"></div>
+
+      <h3 id="h-perfil">Perfil de los estudiantes</h3>
+      <div data-draw="perfil" data-source="perfil_sel"></div>
+
+      <h3 id="h-ind">Condiciones reportadas en la inscripción</h3>
+      <div class="em-ind">
+        <div><span class="em-muted">Empleado actualmente</span><b data-draw="ind" data-dim="Empleado actualmente" data-source="perfil_sel" data-field="pct" data-where="dimension=Empleado actualmente&amp;categoria=Sí">—</b></div>
+        <div><span class="em-muted">Cabeza de hogar</span><b data-draw="ind" data-dim="Cabeza de hogar" data-source="perfil_sel" data-field="pct" data-where="dimension=Cabeza de hogar&amp;categoria=Sí">—</b></div>
+        <div><span class="em-muted">Víctima del conflicto</span><b data-draw="ind" data-dim="Víctima del conflicto" data-source="perfil_sel" data-field="pct" data-where="dimension=Víctima del conflicto&amp;categoria=Sí">—</b></div>
+        <div><span class="em-muted">Con discapacidad</span><b data-draw="ind" data-dim="Persona con discapacidad" data-source="perfil_sel" data-field="pct" data-where="dimension=Persona con discapacidad&amp;categoria=Sí">—</b></div>
+        <div><span class="em-muted">Población migrante</span><b data-draw="ind" data-dim="Población migrante" data-source="perfil_sel" data-field="pct" data-where="dimension=Población migrante&amp;categoria=Sí">—</b></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="em-two">
+    <section class="em-card" id="ranking">
+      <h2>Ranking de zonas</h2>
+      <div style="overflow-x:auto">
+        <table class="em-tbl" data-source="por_comuna" data-row-key="cod">
+          <thead><tr><th data-field="puesto">#</th><th data-field="comuna">Zona</th><th class="n" data-field="estudiantes">Estudiantes</th><th class="n" data-field="pct">% del total</th><th class="bar"></th></tr></thead>
+          <tbody data-draw="ranking"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="em-card" id="barrios">
+      <h2>Barrios con más estudiantes</h2>
+      <p class="em-note" data-draw="barrios_ambito">—</p>
+      <table class="em-tbl" data-source="barrios_sel" data-row-key="barrio">
+        <thead><tr><th data-field="barrio">Barrio</th><th class="n" data-field="estudiantes">Estudiantes</th><th class="n" data-field="pct">% de la selección</th></tr></thead>
+        <tbody data-draw="barrios"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <details id="notas">
+    <summary>Fuente y notas de lectura</summary>
+    <p>Datos: caracterización de 10.467 estudiantes de Estud-IA, cruzada con el formulario de inscripción (campos 3.3 Comuna y 3.4 Barrio). Se excluyen 4 registros sin comuna de residencia. Todos los conteos están agregados; el tablero no contiene datos personales.</p>
+    <p>Límites: capa oficial «Comunas y Corregimientos» del Departamento Administrativo de Planeación, Alcaldía de Medellín (GeoMedellín), simplificada para la web. Licencia CC BY-SA según el catálogo geográfico.</p>
+    <p>El mapa muestra cantidad de estudiantes, no tasa por habitante: comunas más pobladas tienden a tener más participantes. Los rangos de edad separan el grupo de 18 a 28 años, que corresponde a la población joven según la Ley 1622 de 2013. Los porcentajes del perfil se calculan sobre los estudiantes de la selección.</p>
+  </details>
+</div>
+<p class="site-foot">Estud-IA · Alcaldía de Medellín. Datos agregados de la caracterización de estudiantes; corte del 2 de diciembre de 2026.</p>
+</main>
+</body>
+</html>

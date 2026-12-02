@@ -1,0 +1,2327 @@
+cod,capa,linea,barrio,estudiantes
+1,C1,Análisis de datos,Carpinelo,1
+1,C1,Análisis de datos,Granizal,5
+1,C1,Análisis de datos,La Esperanza No. 2,3
+1,C1,Análisis de datos,Moscu No. 2,4
+1,C1,Análisis de datos,Popular,13
+1,C1,Análisis de datos,San Pablo,2
+1,C1,Análisis de datos,Santo Domingo Savio No. 1,7
+1,C1,Análisis de datos,Villa de Guadalupe,3
+1,C1,Ciberseguridad,Aldea Pablo Vi,1
+1,C1,Ciberseguridad,Granizal,1
+1,C1,Ciberseguridad,La Avanzada,1
+1,C1,Ciberseguridad,Moscu No. 2,3
+1,C1,Ciberseguridad,Popular,2
+1,C1,Ciberseguridad,San Pablo,1
+1,C1,Ciberseguridad,Santo Domingo Savio No. 1,4
+1,C1,Ciberseguridad,Santo Domingo Savio No. 2,2
+1,C1,Ciberseguridad,Villa de Guadalupe,2
+1,C1,Inteligencia artificial,Carpinelo,1
+1,C1,Inteligencia artificial,El Compromiso,1
+1,C1,Inteligencia artificial,Granizal,6
+1,C1,Inteligencia artificial,La Avanzada,2
+1,C1,Inteligencia artificial,Moscu No. 2,3
+1,C1,Inteligencia artificial,Popular,15
+1,C1,Inteligencia artificial,San Pablo,3
+1,C1,Inteligencia artificial,Santo Domingo Savio No. 1,7
+1,C1,Inteligencia artificial,Santo Domingo Savio No. 2,5
+1,C1,Marketing digital,Aldea Pablo Vi,1
+1,C1,Marketing digital,El Compromiso,1
+1,C1,Marketing digital,Granizal,3
+1,C1,Marketing digital,La Avanzada,1
+1,C1,Marketing digital,La Esperanza No. 2,1
+1,C1,Marketing digital,Moscu No. 2,2
+1,C1,Marketing digital,Popular,6
+1,C1,Marketing digital,San Pablo,2
+1,C1,Marketing digital,Santo Domingo Savio No. 1,5
+1,C1,Marketing digital,Santo Domingo Savio No. 2,8
+1,C1,Marketing digital,Villa de Guadalupe,2
+1,C1,Nube e infraestructura,Aldea Pablo Vi,1
+1,C1,Nube e infraestructura,Granizal,1
+1,C1,Nube e infraestructura,Moscu No. 2,1
+1,C1,Nube e infraestructura,Popular,2
+1,C1,Nube e infraestructura,San Pablo,1
+1,C1,Programación,El Compromiso,2
+1,C1,Programación,Granizal,5
+1,C1,Programación,La Avanzada,2
+1,C1,Programación,Moscu No. 2,1
+1,C1,Programación,Popular,3
+1,C1,Programación,San Pablo,1
+1,C1,Programación,Santo Domingo Savio No. 1,1
+1,C1,Programación,Santo Domingo Savio No. 2,3
+1,C1,Programación,Villa de Guadalupe,2
+1,C2,Análisis de datos,Carpinelo,1
+1,C2,Análisis de datos,Granizal,1
+1,C2,Análisis de datos,Moscu No. 2,1
+1,C2,Análisis de datos,Popular,11
+1,C2,Análisis de datos,Santo Domingo Savio No. 1,1
+1,C2,Análisis de datos,Santo Domingo Savio No. 2,1
+1,C2,Análisis de datos,Villa de Guadalupe,4
+1,C2,Ciberseguridad,Granizal,2
+1,C2,Ciberseguridad,La Avanzada,1
+1,C2,Ciberseguridad,Moscu No. 2,1
+1,C2,Ciberseguridad,Popular,4
+1,C2,Ciberseguridad,San Pablo,1
+1,C2,Ciberseguridad,Santo Domingo Savio No. 1,5
+1,C2,Ciberseguridad,Villa de Guadalupe,1
+1,C2,Inteligencia artificial,Carpinelo,1
+1,C2,Inteligencia artificial,Granizal,3
+1,C2,Inteligencia artificial,La Avanzada,1
+1,C2,Inteligencia artificial,La Esperanza No. 2,1
+1,C2,Inteligencia artificial,Popular,8
+1,C2,Inteligencia artificial,San Pablo,7
+1,C2,Inteligencia artificial,Santo Domingo Savio No. 1,5
+1,C2,Inteligencia artificial,Villa de Guadalupe,3
+1,C2,Marketing digital,Carpinelo,1
+1,C2,Marketing digital,La Esperanza No. 2,2
+1,C2,Marketing digital,Moscu No. 2,1
+1,C2,Marketing digital,Popular,3
+1,C2,Marketing digital,Santo Domingo Savio No. 1,4
+1,C2,Nube e infraestructura,Moscu No. 2,1
+1,C2,Programación,Aldea Pablo Vi,1
+1,C2,Programación,Granizal,1
+1,C2,Programación,La Avanzada,1
+1,C2,Programación,La Esperanza No. 2,1
+1,C2,Programación,Moscu No. 2,1
+1,C2,Programación,Popular,4
+1,C2,Programación,Santo Domingo Savio No. 2,1
+1,C2,Programación,Villa de Guadalupe,1
+2,C1,Análisis de datos,Andalucia,6
+2,C1,Análisis de datos,El Playon de los Comuneros,3
+2,C1,Análisis de datos,La Francia,4
+2,C1,Análisis de datos,La Frontera,2
+2,C1,Análisis de datos,La Rosa,2
+2,C1,Análisis de datos,Moscu No. 1,3
+2,C1,Análisis de datos,Santa Cruz,12
+2,C1,Análisis de datos,Villa Niza,1
+2,C1,Análisis de datos,Villa del Socorro,4
+2,C1,Ciberseguridad,El Playon de los Comuneros,2
+2,C1,Ciberseguridad,La Francia,2
+2,C1,Ciberseguridad,La Rosa,2
+2,C1,Ciberseguridad,Santa Cruz,4
+2,C1,Ciberseguridad,Villa Niza,2
+2,C1,Ciberseguridad,Villa del Socorro,1
+2,C1,Inteligencia artificial,Andalucia,12
+2,C1,Inteligencia artificial,El Playon de los Comuneros,9
+2,C1,Inteligencia artificial,La Francia,9
+2,C1,Inteligencia artificial,La Frontera,5
+2,C1,Inteligencia artificial,La Rosa,4
+2,C1,Inteligencia artificial,Moscu No. 1,2
+2,C1,Inteligencia artificial,Pablo Vi,5
+2,C1,Inteligencia artificial,Santa Cruz,12
+2,C1,Inteligencia artificial,Villa Niza,3
+2,C1,Inteligencia artificial,Villa del Socorro,3
+2,C1,Marketing digital,Andalucia,8
+2,C1,Marketing digital,El Playon de los Comuneros,6
+2,C1,Marketing digital,La Francia,4
+2,C1,Marketing digital,La Frontera,2
+2,C1,Marketing digital,La Isla,2
+2,C1,Marketing digital,La Rosa,7
+2,C1,Marketing digital,Moscu No. 1,2
+2,C1,Marketing digital,Pablo Vi,2
+2,C1,Marketing digital,Santa Cruz,4
+2,C1,Marketing digital,Villa Niza,4
+2,C1,Nube e infraestructura,Andalucia,3
+2,C1,Nube e infraestructura,El Playon de los Comuneros,2
+2,C1,Nube e infraestructura,La Rosa,2
+2,C1,Nube e infraestructura,Moscu No. 1,1
+2,C1,Nube e infraestructura,Santa Cruz,2
+2,C1,Programación,Andalucia,4
+2,C1,Programación,El Playon de los Comuneros,1
+2,C1,Programación,La Francia,3
+2,C1,Programación,La Frontera,1
+2,C1,Programación,La Isla,3
+2,C1,Programación,La Rosa,1
+2,C1,Programación,Pablo Vi,2
+2,C1,Programación,Santa Cruz,2
+2,C1,Programación,Villa Niza,2
+2,C1,Programación,Villa del Socorro,3
+2,C2,Análisis de datos,Andalucia,4
+2,C2,Análisis de datos,La Francia,3
+2,C2,Análisis de datos,La Isla,3
+2,C2,Análisis de datos,La Rosa,1
+2,C2,Análisis de datos,Pablo Vi,3
+2,C2,Análisis de datos,Santa Cruz,7
+2,C2,Análisis de datos,Villa del Socorro,3
+2,C2,Ciberseguridad,Andalucia,1
+2,C2,Ciberseguridad,El Playon de los Comuneros,2
+2,C2,Ciberseguridad,La Francia,1
+2,C2,Ciberseguridad,La Frontera,1
+2,C2,Ciberseguridad,La Rosa,3
+2,C2,Ciberseguridad,Moscu No. 1,1
+2,C2,Ciberseguridad,Santa Cruz,1
+2,C2,Inteligencia artificial,Andalucia,6
+2,C2,Inteligencia artificial,El Playon de los Comuneros,1
+2,C2,Inteligencia artificial,La Francia,2
+2,C2,Inteligencia artificial,La Frontera,1
+2,C2,Inteligencia artificial,La Isla,1
+2,C2,Inteligencia artificial,La Rosa,4
+2,C2,Inteligencia artificial,Moscu No. 1,1
+2,C2,Inteligencia artificial,Pablo Vi,2
+2,C2,Inteligencia artificial,Santa Cruz,6
+2,C2,Inteligencia artificial,Villa Niza,3
+2,C2,Inteligencia artificial,Villa del Socorro,2
+2,C2,Marketing digital,Andalucia,1
+2,C2,Marketing digital,El Playon de los Comuneros,3
+2,C2,Marketing digital,La Francia,2
+2,C2,Marketing digital,La Isla,1
+2,C2,Marketing digital,La Rosa,3
+2,C2,Marketing digital,Pablo Vi,1
+2,C2,Marketing digital,Santa Cruz,3
+2,C2,Marketing digital,Villa del Socorro,2
+2,C2,Nube e infraestructura,Pablo Vi,1
+2,C2,Nube e infraestructura,Santa Cruz,1
+2,C2,Nube e infraestructura,Villa Niza,1
+2,C2,Programación,Andalucia,2
+2,C2,Programación,El Playon de los Comuneros,2
+2,C2,Programación,La Francia,2
+2,C2,Programación,La Frontera,1
+2,C2,Programación,La Isla,1
+2,C2,Programación,La Rosa,1
+2,C2,Programación,Santa Cruz,7
+2,C2,Programación,Villa Niza,1
+3,C1,Análisis de datos,Campo Valdes No. 2,7
+3,C1,Análisis de datos,El Pomar,3
+3,C1,Análisis de datos,El Raizal,1
+3,C1,Análisis de datos,La Cruz,5
+3,C1,Análisis de datos,La Salle,7
+3,C1,Análisis de datos,Las Granjas,5
+3,C1,Análisis de datos,Manrique Central No. 2,14
+3,C1,Análisis de datos,Manrique Oriental,15
+3,C1,Análisis de datos,Maria Cano - Carambolas,2
+3,C1,Análisis de datos,San Jose de la Cima No. 1,1
+3,C1,Análisis de datos,San Jose de la Cima No. 2,1
+3,C1,Análisis de datos,Santa Ines,3
+3,C1,Análisis de datos,Versalles No. 1,2
+3,C1,Análisis de datos,Versalles No. 2,2
+3,C1,Ciberseguridad,El Pomar,1
+3,C1,Ciberseguridad,El Raizal,1
+3,C1,Ciberseguridad,La Salle,2
+3,C1,Ciberseguridad,Las Granjas,3
+3,C1,Ciberseguridad,Manrique Central No. 2,5
+3,C1,Ciberseguridad,Manrique Oriental,3
+3,C1,Ciberseguridad,San Jose de la Cima No. 1,1
+3,C1,Ciberseguridad,San Jose de la Cima No. 2,1
+3,C1,Ciberseguridad,Santa Ines,2
+3,C1,Ciberseguridad,Versalles No. 1,3
+3,C1,Ciberseguridad,Versalles No. 2,1
+3,C1,Inteligencia artificial,Campo Valdes No. 2,6
+3,C1,Inteligencia artificial,El Pomar,6
+3,C1,Inteligencia artificial,El Raizal,2
+3,C1,Inteligencia artificial,La Cruz,1
+3,C1,Inteligencia artificial,La Salle,9
+3,C1,Inteligencia artificial,Las Granjas,9
+3,C1,Inteligencia artificial,Manrique Central No. 2,25
+3,C1,Inteligencia artificial,Manrique Oriental,20
+3,C1,Inteligencia artificial,San Jose de la Cima No. 1,4
+3,C1,Inteligencia artificial,San Jose de la Cima No. 2,2
+3,C1,Inteligencia artificial,Santa Ines,9
+3,C1,Inteligencia artificial,Versalles No. 1,3
+3,C1,Inteligencia artificial,Versalles No. 2,1
+3,C1,Marketing digital,Campo Valdes No. 2,5
+3,C1,Marketing digital,El Pomar,1
+3,C1,Marketing digital,El Raizal,4
+3,C1,Marketing digital,La Cruz,1
+3,C1,Marketing digital,La Salle,5
+3,C1,Marketing digital,Las Granjas,2
+3,C1,Marketing digital,Manrique Central No. 2,15
+3,C1,Marketing digital,Manrique Oriental,18
+3,C1,Marketing digital,Oriente,3
+3,C1,Marketing digital,San Jose de la Cima No. 1,1
+3,C1,Marketing digital,Santa Ines,3
+3,C1,Marketing digital,Versalles No. 1,1
+3,C1,Nube e infraestructura,Campo Valdes No. 2,1
+3,C1,Nube e infraestructura,El Pomar,2
+3,C1,Nube e infraestructura,La Cruz,2
+3,C1,Nube e infraestructura,La Salle,1
+3,C1,Nube e infraestructura,Las Granjas,4
+3,C1,Nube e infraestructura,Manrique Central No. 2,1
+3,C1,Nube e infraestructura,Manrique Oriental,3
+3,C1,Nube e infraestructura,Santa Ines,1
+3,C1,Nube e infraestructura,Versalles No. 1,1
+3,C1,Programación,Campo Valdes No. 2,6
+3,C1,Programación,El Pomar,3
+3,C1,Programación,El Raizal,1
+3,C1,Programación,La Salle,6
+3,C1,Programación,Las Granjas,4
+3,C1,Programación,Manrique Central No. 2,7
+3,C1,Programación,Manrique Oriental,2
+3,C1,Programación,San Jose de la Cima No. 1,1
+3,C1,Programación,Santa Ines,2
+3,C1,Programación,Versalles No. 1,1
+3,C1,Programación,Versalles No. 2,1
+3,C2,Análisis de datos,Campo Valdes No. 2,3
+3,C2,Análisis de datos,El Pomar,1
+3,C2,Análisis de datos,El Raizal,1
+3,C2,Análisis de datos,La Cruz,2
+3,C2,Análisis de datos,La Salle,1
+3,C2,Análisis de datos,Las Granjas,4
+3,C2,Análisis de datos,Manrique Central No. 2,6
+3,C2,Análisis de datos,Manrique Oriental,13
+3,C2,Análisis de datos,San Jose de la Cima No. 1,3
+3,C2,Análisis de datos,San Jose de la Cima No. 2,2
+3,C2,Ciberseguridad,Campo Valdes No. 2,1
+3,C2,Ciberseguridad,El Pomar,1
+3,C2,Ciberseguridad,El Raizal,1
+3,C2,Ciberseguridad,La Cruz,1
+3,C2,Ciberseguridad,La Salle,2
+3,C2,Ciberseguridad,Las Granjas,3
+3,C2,Ciberseguridad,Manrique Central No. 2,1
+3,C2,Ciberseguridad,Manrique Oriental,3
+3,C2,Ciberseguridad,Maria Cano - Carambolas,1
+3,C2,Ciberseguridad,Santa Ines,1
+3,C2,Ciberseguridad,Versalles No. 1,1
+3,C2,Inteligencia artificial,Campo Valdes No. 2,7
+3,C2,Inteligencia artificial,El Raizal,3
+3,C2,Inteligencia artificial,La Cruz,1
+3,C2,Inteligencia artificial,La Salle,5
+3,C2,Inteligencia artificial,Las Granjas,4
+3,C2,Inteligencia artificial,Manrique Central No. 2,9
+3,C2,Inteligencia artificial,Manrique Oriental,10
+3,C2,Inteligencia artificial,San Jose de la Cima No. 1,2
+3,C2,Inteligencia artificial,San Jose de la Cima No. 2,3
+3,C2,Inteligencia artificial,Santa Ines,5
+3,C2,Inteligencia artificial,Versalles No. 1,2
+3,C2,Marketing digital,Campo Valdes No. 2,5
+3,C2,Marketing digital,El Pomar,3
+3,C2,Marketing digital,El Raizal,2
+3,C2,Marketing digital,La Cruz,1
+3,C2,Marketing digital,La Salle,3
+3,C2,Marketing digital,Las Granjas,5
+3,C2,Marketing digital,Manrique Central No. 2,4
+3,C2,Marketing digital,Manrique Oriental,7
+3,C2,Marketing digital,San Jose de la Cima No. 1,1
+3,C2,Marketing digital,San Jose de la Cima No. 2,1
+3,C2,Marketing digital,Santa Ines,3
+3,C2,Nube e infraestructura,Campo Valdes No. 2,2
+3,C2,Nube e infraestructura,Las Granjas,2
+3,C2,Nube e infraestructura,Manrique Oriental,1
+3,C2,Nube e infraestructura,San Jose de la Cima No. 1,1
+3,C2,Programación,Campo Valdes No. 2,1
+3,C2,Programación,El Pomar,1
+3,C2,Programación,El Raizal,1
+3,C2,Programación,La Cruz,2
+3,C2,Programación,Las Granjas,1
+3,C2,Programación,Manrique Central No. 2,6
+3,C2,Programación,Manrique Oriental,5
+3,C2,Programación,San Jose de la Cima No. 1,1
+3,C2,Programación,San Jose de la Cima No. 2,2
+3,C2,Programación,Santa Ines,3
+3,C2,Programación,Versalles No. 1,1
+3,C2,Programación,Versalles No. 2,1
+4,C1,Análisis de datos,Aranjuez,36
+4,C1,Análisis de datos,Berlin,2
+4,C1,Análisis de datos,Brasilia,4
+4,C1,Análisis de datos,Campo Valdes No. 1,17
+4,C1,Análisis de datos,La Piñuela,2
+4,C1,Análisis de datos,Las Esmeraldas,2
+4,C1,Análisis de datos,Moravia,7
+4,C1,Análisis de datos,Palermo,4
+4,C1,Análisis de datos,San Isidro,5
+4,C1,Análisis de datos,Sevilla,3
+4,C1,Ciberseguridad,Aranjuez,10
+4,C1,Ciberseguridad,Brasilia,1
+4,C1,Ciberseguridad,Campo Valdes No. 1,7
+4,C1,Ciberseguridad,Miranda,3
+4,C1,Ciberseguridad,Moravia,1
+4,C1,Ciberseguridad,Sevilla,2
+4,C1,Inteligencia artificial,Aranjuez,53
+4,C1,Inteligencia artificial,Berlin,7
+4,C1,Inteligencia artificial,Bermejal - los Alamos,3
+4,C1,Inteligencia artificial,Brasilia,4
+4,C1,Inteligencia artificial,Campo Valdes No. 1,30
+4,C1,Inteligencia artificial,La Piñuela,4
+4,C1,Inteligencia artificial,Las Esmeraldas,2
+4,C1,Inteligencia artificial,Manrique Central No. 1,2
+4,C1,Inteligencia artificial,Miranda,2
+4,C1,Inteligencia artificial,Moravia,15
+4,C1,Inteligencia artificial,Palermo,1
+4,C1,Inteligencia artificial,San Isidro,10
+4,C1,Inteligencia artificial,San Pedro,1
+4,C1,Inteligencia artificial,Sevilla,5
+4,C1,Marketing digital,Aranjuez,32
+4,C1,Marketing digital,Berlin,2
+4,C1,Marketing digital,Brasilia,2
+4,C1,Marketing digital,Campo Valdes No. 1,13
+4,C1,Marketing digital,La Piñuela,2
+4,C1,Marketing digital,Las Esmeraldas,1
+4,C1,Marketing digital,Manrique Central No. 1,1
+4,C1,Marketing digital,Miranda,1
+4,C1,Marketing digital,Moravia,7
+4,C1,Marketing digital,San Isidro,4
+4,C1,Nube e infraestructura,Aranjuez,11
+4,C1,Nube e infraestructura,Campo Valdes No. 1,2
+4,C1,Nube e infraestructura,Moravia,1
+4,C1,Nube e infraestructura,Sevilla,1
+4,C1,Programación,Aranjuez,22
+4,C1,Programación,Berlin,2
+4,C1,Programación,Bermejal - los Alamos,2
+4,C1,Programación,Campo Valdes No. 1,11
+4,C1,Programación,La Piñuela,1
+4,C1,Programación,Las Esmeraldas,2
+4,C1,Programación,Miranda,2
+4,C1,Programación,Moravia,6
+4,C1,Programación,Sevilla,10
+4,C2,Análisis de datos,Aranjuez,17
+4,C2,Análisis de datos,Berlin,1
+4,C2,Análisis de datos,Brasilia,2
+4,C2,Análisis de datos,Campo Valdes No. 1,8
+4,C2,Análisis de datos,La Piñuela,2
+4,C2,Análisis de datos,Las Esmeraldas,1
+4,C2,Análisis de datos,Manrique Central No. 1,1
+4,C2,Análisis de datos,Moravia,9
+4,C2,Análisis de datos,San Isidro,1
+4,C2,Análisis de datos,Sevilla,5
+4,C2,Ciberseguridad,Aranjuez,9
+4,C2,Ciberseguridad,Bermejal - los Alamos,1
+4,C2,Ciberseguridad,Campo Valdes No. 1,1
+4,C2,Ciberseguridad,La Piñuela,2
+4,C2,Ciberseguridad,Las Esmeraldas,1
+4,C2,Ciberseguridad,Moravia,2
+4,C2,Ciberseguridad,San Isidro,3
+4,C2,Ciberseguridad,San Pedro,1
+4,C2,Inteligencia artificial,Aranjuez,29
+4,C2,Inteligencia artificial,Berlin,3
+4,C2,Inteligencia artificial,Bermejal - los Alamos,1
+4,C2,Inteligencia artificial,Brasilia,2
+4,C2,Inteligencia artificial,Campo Valdes No. 1,20
+4,C2,Inteligencia artificial,La Piñuela,2
+4,C2,Inteligencia artificial,Las Esmeraldas,1
+4,C2,Inteligencia artificial,Manrique Central No. 1,1
+4,C2,Inteligencia artificial,Miranda,1
+4,C2,Inteligencia artificial,Moravia,4
+4,C2,Inteligencia artificial,Palermo,1
+4,C2,Inteligencia artificial,San Isidro,4
+4,C2,Inteligencia artificial,Sevilla,1
+4,C2,Marketing digital,Aranjuez,11
+4,C2,Marketing digital,Berlin,2
+4,C2,Marketing digital,Campo Valdes No. 1,2
+4,C2,Marketing digital,La Piñuela,1
+4,C2,Marketing digital,Las Esmeraldas,1
+4,C2,Marketing digital,Moravia,2
+4,C2,Marketing digital,San Isidro,3
+4,C2,Marketing digital,Sevilla,3
+4,C2,Nube e infraestructura,Aranjuez,3
+4,C2,Nube e infraestructura,Berlin,1
+4,C2,Nube e infraestructura,Campo Valdes No. 1,2
+4,C2,Nube e infraestructura,La Piñuela,2
+4,C2,Nube e infraestructura,Manrique Central No. 1,2
+4,C2,Programación,Aranjuez,7
+4,C2,Programación,Berlin,2
+4,C2,Programación,Bermejal - los Alamos,1
+4,C2,Programación,Brasilia,1
+4,C2,Programación,Campo Valdes No. 1,3
+4,C2,Programación,La Piñuela,1
+4,C2,Programación,Las Esmeraldas,2
+4,C2,Programación,Manrique Central No. 1,1
+4,C2,Programación,Moravia,1
+4,C2,Programación,Palermo,1
+4,C2,Programación,San Isidro,1
+4,C2,Programación,San Pedro,1
+4,C2,Programación,Sevilla,1
+5,C1,Análisis de datos,Alfonso Lopez,10
+5,C1,Análisis de datos,Belalcazar,5
+5,C1,Análisis de datos,Boyaca,10
+5,C1,Análisis de datos,Caribe,1
+5,C1,Análisis de datos,Castilla,37
+5,C1,Análisis de datos,El Progreso,1
+5,C1,Análisis de datos,Florencia,6
+5,C1,Análisis de datos,Francisco Antonio Zea,10
+5,C1,Análisis de datos,Girardot,6
+5,C1,Análisis de datos,Hector Abad Gomez,5
+5,C1,Análisis de datos,Las Brisas,10
+5,C1,Análisis de datos,Tejelo,8
+5,C1,Análisis de datos,Toscana,3
+5,C1,Análisis de datos,Tricentenario,14
+5,C1,Ciberseguridad,Alfonso Lopez,4
+5,C1,Ciberseguridad,Belalcazar,1
+5,C1,Ciberseguridad,Boyaca,1
+5,C1,Ciberseguridad,Caribe,1
+5,C1,Ciberseguridad,Castilla,18
+5,C1,Ciberseguridad,Florencia,4
+5,C1,Ciberseguridad,Francisco Antonio Zea,1
+5,C1,Ciberseguridad,Girardot,3
+5,C1,Ciberseguridad,Hector Abad Gomez,1
+5,C1,Ciberseguridad,Las Brisas,3
+5,C1,Ciberseguridad,Tejelo,1
+5,C1,Ciberseguridad,Toscana,3
+5,C1,Ciberseguridad,Tricentenario,4
+5,C1,Inteligencia artificial,Alfonso Lopez,11
+5,C1,Inteligencia artificial,Belalcazar,3
+5,C1,Inteligencia artificial,Boyaca,5
+5,C1,Inteligencia artificial,Castilla,56
+5,C1,Inteligencia artificial,El Progreso,1
+5,C1,Inteligencia artificial,Florencia,14
+5,C1,Inteligencia artificial,Francisco Antonio Zea,12
+5,C1,Inteligencia artificial,Girardot,17
+5,C1,Inteligencia artificial,Hector Abad Gomez,3
+5,C1,Inteligencia artificial,Las Brisas,11
+5,C1,Inteligencia artificial,Tejelo,9
+5,C1,Inteligencia artificial,Toscana,6
+5,C1,Inteligencia artificial,Tricentenario,14
+5,C1,Marketing digital,Alfonso Lopez,4
+5,C1,Marketing digital,Belalcazar,1
+5,C1,Marketing digital,Boyaca,4
+5,C1,Marketing digital,Caribe,2
+5,C1,Marketing digital,Castilla,19
+5,C1,Marketing digital,Florencia,11
+5,C1,Marketing digital,Francisco Antonio Zea,4
+5,C1,Marketing digital,Girardot,10
+5,C1,Marketing digital,Las Brisas,3
+5,C1,Marketing digital,Tejelo,2
+5,C1,Marketing digital,Toscana,3
+5,C1,Marketing digital,Tricentenario,12
+5,C1,Nube e infraestructura,Alfonso Lopez,1
+5,C1,Nube e infraestructura,Belalcazar,2
+5,C1,Nube e infraestructura,Castilla,6
+5,C1,Nube e infraestructura,Florencia,2
+5,C1,Nube e infraestructura,Hector Abad Gomez,1
+5,C1,Nube e infraestructura,Las Brisas,3
+5,C1,Nube e infraestructura,Tejelo,1
+5,C1,Nube e infraestructura,Toscana,2
+5,C1,Nube e infraestructura,Tricentenario,3
+5,C1,Programación,Alfonso Lopez,7
+5,C1,Programación,Belalcazar,2
+5,C1,Programación,Boyaca,4
+5,C1,Programación,Castilla,21
+5,C1,Programación,Florencia,4
+5,C1,Programación,Francisco Antonio Zea,1
+5,C1,Programación,Las Brisas,6
+5,C1,Programación,Tejelo,1
+5,C1,Programación,Toscana,2
+5,C1,Programación,Tricentenario,2
+5,C2,Análisis de datos,Alfonso Lopez,4
+5,C2,Análisis de datos,Belalcazar,1
+5,C2,Análisis de datos,Boyaca,6
+5,C2,Análisis de datos,Castilla,18
+5,C2,Análisis de datos,Florencia,7
+5,C2,Análisis de datos,Francisco Antonio Zea,5
+5,C2,Análisis de datos,Girardot,2
+5,C2,Análisis de datos,Hector Abad Gomez,2
+5,C2,Análisis de datos,Las Brisas,3
+5,C2,Análisis de datos,Tejelo,1
+5,C2,Análisis de datos,Toscana,2
+5,C2,Análisis de datos,Tricentenario,1
+5,C2,Ciberseguridad,Alfonso Lopez,1
+5,C2,Ciberseguridad,Belalcazar,2
+5,C2,Ciberseguridad,Boyaca,1
+5,C2,Ciberseguridad,Castilla,7
+5,C2,Ciberseguridad,Florencia,4
+5,C2,Ciberseguridad,Francisco Antonio Zea,1
+5,C2,Ciberseguridad,Girardot,4
+5,C2,Ciberseguridad,Las Brisas,2
+5,C2,Ciberseguridad,Tricentenario,1
+5,C2,Inteligencia artificial,Alfonso Lopez,8
+5,C2,Inteligencia artificial,Belalcazar,4
+5,C2,Inteligencia artificial,Boyaca,3
+5,C2,Inteligencia artificial,Castilla,22
+5,C2,Inteligencia artificial,El Progreso,1
+5,C2,Inteligencia artificial,Florencia,11
+5,C2,Inteligencia artificial,Francisco Antonio Zea,5
+5,C2,Inteligencia artificial,Girardot,6
+5,C2,Inteligencia artificial,Hector Abad Gomez,2
+5,C2,Inteligencia artificial,Las Brisas,8
+5,C2,Inteligencia artificial,Tejelo,4
+5,C2,Inteligencia artificial,Tricentenario,6
+5,C2,Marketing digital,Alfonso Lopez,1
+5,C2,Marketing digital,Belalcazar,3
+5,C2,Marketing digital,Boyaca,5
+5,C2,Marketing digital,Castilla,20
+5,C2,Marketing digital,Florencia,1
+5,C2,Marketing digital,Francisco Antonio Zea,4
+5,C2,Marketing digital,Girardot,3
+5,C2,Marketing digital,Hector Abad Gomez,1
+5,C2,Marketing digital,Las Brisas,5
+5,C2,Marketing digital,Tejelo,3
+5,C2,Marketing digital,Toscana,1
+5,C2,Marketing digital,Tricentenario,1
+5,C2,Nube e infraestructura,Alfonso Lopez,1
+5,C2,Nube e infraestructura,Boyaca,2
+5,C2,Nube e infraestructura,Castilla,3
+5,C2,Nube e infraestructura,Florencia,2
+5,C2,Nube e infraestructura,Francisco Antonio Zea,2
+5,C2,Nube e infraestructura,Girardot,2
+5,C2,Nube e infraestructura,Hector Abad Gomez,1
+5,C2,Nube e infraestructura,Tejelo,1
+5,C2,Programación,Alfonso Lopez,4
+5,C2,Programación,Belalcazar,1
+5,C2,Programación,Boyaca,1
+5,C2,Programación,Castilla,13
+5,C2,Programación,Florencia,3
+5,C2,Programación,Francisco Antonio Zea,1
+5,C2,Programación,Girardot,1
+5,C2,Programación,Tejelo,2
+5,C2,Programación,Toscana,4
+5,C2,Programación,Tricentenario,1
+6,C1,Análisis de datos,Doce de Octubre No. 1,7
+6,C1,Análisis de datos,Doce de Octubre No. 2,7
+6,C1,Análisis de datos,El Triunfo,3
+6,C1,Análisis de datos,Kennedy,7
+6,C1,Análisis de datos,La Esperanza,5
+6,C1,Análisis de datos,Mirador del Doce,1
+6,C1,Análisis de datos,Pedregal,17
+6,C1,Análisis de datos,Picachito,6
+6,C1,Análisis de datos,Picacho,6
+6,C1,Análisis de datos,San Martin de Porres,3
+6,C1,Análisis de datos,Santander,4
+6,C1,Ciberseguridad,Doce de Octubre No. 1,6
+6,C1,Ciberseguridad,Doce de Octubre No. 2,5
+6,C1,Ciberseguridad,El Progreso No. 2,1
+6,C1,Ciberseguridad,La Esperanza,1
+6,C1,Ciberseguridad,Mirador del Doce,1
+6,C1,Ciberseguridad,Pedregal,6
+6,C1,Ciberseguridad,Picachito,2
+6,C1,Ciberseguridad,San Martin de Porres,1
+6,C1,Inteligencia artificial,Doce de Octubre No. 1,25
+6,C1,Inteligencia artificial,Doce de Octubre No. 2,10
+6,C1,Inteligencia artificial,El Progreso No. 2,3
+6,C1,Inteligencia artificial,El Triunfo,1
+6,C1,Inteligencia artificial,Kennedy,6
+6,C1,Inteligencia artificial,La Esperanza,4
+6,C1,Inteligencia artificial,Mirador del Doce,2
+6,C1,Inteligencia artificial,Pedregal,17
+6,C1,Inteligencia artificial,Picachito,3
+6,C1,Inteligencia artificial,Picacho,3
+6,C1,Inteligencia artificial,San Martin de Porres,8
+6,C1,Inteligencia artificial,Santander,10
+6,C1,Marketing digital,Doce de Octubre No. 1,10
+6,C1,Marketing digital,Doce de Octubre No. 2,3
+6,C1,Marketing digital,El Progreso No. 2,2
+6,C1,Marketing digital,Kennedy,5
+6,C1,Marketing digital,Pedregal,8
+6,C1,Marketing digital,Picachito,1
+6,C1,Marketing digital,Picacho,5
+6,C1,Marketing digital,San Martin de Porres,5
+6,C1,Marketing digital,Santander,5
+6,C1,Nube e infraestructura,Doce de Octubre No. 1,3
+6,C1,Nube e infraestructura,Doce de Octubre No. 2,2
+6,C1,Nube e infraestructura,Kennedy,2
+6,C1,Nube e infraestructura,Pedregal,3
+6,C1,Nube e infraestructura,Picacho,3
+6,C1,Programación,Doce de Octubre No. 1,7
+6,C1,Programación,Doce de Octubre No. 2,4
+6,C1,Programación,Kennedy,7
+6,C1,Programación,La Esperanza,1
+6,C1,Programación,Pedregal,11
+6,C1,Programación,Picachito,1
+6,C1,Programación,Picacho,5
+6,C1,Programación,San Martin de Porres,3
+6,C1,Programación,Santander,4
+6,C2,Análisis de datos,Doce de Octubre No. 1,11
+6,C2,Análisis de datos,Doce de Octubre No. 2,2
+6,C2,Análisis de datos,El Progreso No. 2,2
+6,C2,Análisis de datos,Kennedy,3
+6,C2,Análisis de datos,Pedregal,6
+6,C2,Análisis de datos,Picachito,1
+6,C2,Análisis de datos,Picacho,2
+6,C2,Análisis de datos,San Martin de Porres,3
+6,C2,Análisis de datos,Santander,1
+6,C2,Ciberseguridad,Doce de Octubre No. 1,4
+6,C2,Ciberseguridad,El Progreso No. 2,2
+6,C2,Ciberseguridad,Kennedy,1
+6,C2,Ciberseguridad,La Esperanza,1
+6,C2,Ciberseguridad,Pedregal,3
+6,C2,Ciberseguridad,Picachito,2
+6,C2,Ciberseguridad,San Martin de Porres,1
+6,C2,Ciberseguridad,Santander,3
+6,C2,Inteligencia artificial,Doce de Octubre No. 1,9
+6,C2,Inteligencia artificial,Doce de Octubre No. 2,6
+6,C2,Inteligencia artificial,El Triunfo,1
+6,C2,Inteligencia artificial,Kennedy,3
+6,C2,Inteligencia artificial,La Esperanza,1
+6,C2,Inteligencia artificial,Mirador del Doce,2
+6,C2,Inteligencia artificial,Pedregal,16
+6,C2,Inteligencia artificial,Picachito,1
+6,C2,Inteligencia artificial,Picacho,2
+6,C2,Inteligencia artificial,San Martin de Porres,1
+6,C2,Marketing digital,Doce de Octubre No. 1,6
+6,C2,Marketing digital,Doce de Octubre No. 2,2
+6,C2,Marketing digital,Kennedy,7
+6,C2,Marketing digital,Pedregal,5
+6,C2,Marketing digital,Picacho,2
+6,C2,Marketing digital,Santander,2
+6,C2,Nube e infraestructura,Doce de Octubre No. 1,1
+6,C2,Nube e infraestructura,Doce de Octubre No. 2,1
+6,C2,Nube e infraestructura,Kennedy,1
+6,C2,Nube e infraestructura,La Esperanza,1
+6,C2,Nube e infraestructura,Pedregal,2
+6,C2,Nube e infraestructura,Picachito,1
+6,C2,Nube e infraestructura,San Martin de Porres,1
+6,C2,Programación,Doce de Octubre No. 1,5
+6,C2,Programación,Pedregal,3
+6,C2,Programación,Picachito,2
+6,C2,Programación,Picacho,2
+6,C2,Programación,Santander,2
+7,C1,Análisis de datos,Altamira,2
+7,C1,Análisis de datos,Aures No. 1,8
+7,C1,Análisis de datos,Aures No. 2,9
+7,C1,Análisis de datos,Bello Horizonte,6
+7,C1,Análisis de datos,Cerro el Volador,2
+7,C1,Análisis de datos,Cordoba,7
+7,C1,Análisis de datos,Cucaracho,9
+7,C1,Análisis de datos,El Diamante,17
+7,C1,Análisis de datos,Fuente Clara,1
+7,C1,Análisis de datos,La Pilarica,7
+7,C1,Análisis de datos,Lopez de Mesa,5
+7,C1,Análisis de datos,Monteclaro,2
+7,C1,Análisis de datos,Nueva Villa de la Iguana,6
+7,C1,Análisis de datos,Olaya Herrera,3
+7,C1,Análisis de datos,Pajarito,11
+7,C1,Análisis de datos,Palenque,6
+7,C1,Análisis de datos,Robledo,34
+7,C1,Análisis de datos,San German,5
+7,C1,Análisis de datos,Santa Margarita,11
+7,C1,Análisis de datos,Villa Flora,14
+7,C1,Ciberseguridad,Altamira,2
+7,C1,Ciberseguridad,Aures No. 1,3
+7,C1,Ciberseguridad,Aures No. 2,5
+7,C1,Ciberseguridad,Bello Horizonte,5
+7,C1,Ciberseguridad,Cordoba,3
+7,C1,Ciberseguridad,Cucaracho,2
+7,C1,Ciberseguridad,El Diamante,1
+7,C1,Ciberseguridad,Facultad de Minas - Universidad Nacional,1
+7,C1,Ciberseguridad,Fuente Clara,2
+7,C1,Ciberseguridad,La Pilarica,1
+7,C1,Ciberseguridad,Lopez de Mesa,1
+7,C1,Ciberseguridad,Monteclaro,1
+7,C1,Ciberseguridad,Nueva Villa de la Iguana,1
+7,C1,Ciberseguridad,Pajarito,6
+7,C1,Ciberseguridad,Palenque,3
+7,C1,Ciberseguridad,Robledo,6
+7,C1,Ciberseguridad,San German,5
+7,C1,Ciberseguridad,Santa Margarita,3
+7,C1,Ciberseguridad,Villa Flora,4
+7,C1,Inteligencia artificial,Altamira,9
+7,C1,Inteligencia artificial,Aures No. 1,9
+7,C1,Inteligencia artificial,Aures No. 2,19
+7,C1,Inteligencia artificial,Bello Horizonte,16
+7,C1,Inteligencia artificial,Bosques de San Pablo,2
+7,C1,Inteligencia artificial,Cordoba,15
+7,C1,Inteligencia artificial,Cucaracho,9
+7,C1,Inteligencia artificial,El Diamante,21
+7,C1,Inteligencia artificial,Facultad de Minas - Universidad Nacional,1
+7,C1,Inteligencia artificial,Fuente Clara,4
+7,C1,Inteligencia artificial,La Pilarica,17
+7,C1,Inteligencia artificial,Lopez de Mesa,6
+7,C1,Inteligencia artificial,Monteclaro,1
+7,C1,Inteligencia artificial,Nueva Villa de la Iguana,1
+7,C1,Inteligencia artificial,Pajarito,19
+7,C1,Inteligencia artificial,Palenque,14
+7,C1,Inteligencia artificial,Robledo,54
+7,C1,Inteligencia artificial,San German,33
+7,C1,Inteligencia artificial,Santa Margarita,5
+7,C1,Inteligencia artificial,Villa Flora,11
+7,C1,Marketing digital,Altamira,7
+7,C1,Marketing digital,Aures No. 1,10
+7,C1,Marketing digital,Aures No. 2,7
+7,C1,Marketing digital,Bello Horizonte,6
+7,C1,Marketing digital,Bosques de San Pablo,1
+7,C1,Marketing digital,Cerro el Volador,1
+7,C1,Marketing digital,Cordoba,5
+7,C1,Marketing digital,Cucaracho,5
+7,C1,Marketing digital,El Diamante,9
+7,C1,Marketing digital,Facultad de Minas - Universidad Nacional,1
+7,C1,Marketing digital,Fuente Clara,2
+7,C1,Marketing digital,La Pilarica,5
+7,C1,Marketing digital,Lopez de Mesa,3
+7,C1,Marketing digital,Nueva Villa de la Iguana,2
+7,C1,Marketing digital,Pajarito,16
+7,C1,Marketing digital,Palenque,2
+7,C1,Marketing digital,Robledo,27
+7,C1,Marketing digital,San German,8
+7,C1,Marketing digital,Santa Margarita,7
+7,C1,Marketing digital,Villa Flora,11
+7,C1,Nube e infraestructura,Altamira,4
+7,C1,Nube e infraestructura,Aures No. 1,2
+7,C1,Nube e infraestructura,Aures No. 2,2
+7,C1,Nube e infraestructura,Bello Horizonte,2
+7,C1,Nube e infraestructura,Cordoba,2
+7,C1,Nube e infraestructura,Cucaracho,3
+7,C1,Nube e infraestructura,El Diamante,2
+7,C1,Nube e infraestructura,La Pilarica,2
+7,C1,Nube e infraestructura,Olaya Herrera,1
+7,C1,Nube e infraestructura,Pajarito,2
+7,C1,Nube e infraestructura,Robledo,5
+7,C1,Nube e infraestructura,San German,2
+7,C1,Nube e infraestructura,Santa Margarita,4
+7,C1,Nube e infraestructura,Villa Flora,2
+7,C1,Programación,Altamira,2
+7,C1,Programación,Aures No. 1,2
+7,C1,Programación,Aures No. 2,5
+7,C1,Programación,Bello Horizonte,5
+7,C1,Programación,Cucaracho,7
+7,C1,Programación,El Diamante,9
+7,C1,Programación,Fuente Clara,2
+7,C1,Programación,La Pilarica,4
+7,C1,Programación,Lopez de Mesa,4
+7,C1,Programación,Olaya Herrera,1
+7,C1,Programación,Pajarito,3
+7,C1,Programación,Palenque,8
+7,C1,Programación,Robledo,22
+7,C1,Programación,San German,3
+7,C1,Programación,Santa Margarita,7
+7,C1,Programación,Villa Flora,6
+7,C2,Análisis de datos,Altamira,4
+7,C2,Análisis de datos,Aures No. 1,9
+7,C2,Análisis de datos,Aures No. 2,3
+7,C2,Análisis de datos,Bello Horizonte,4
+7,C2,Análisis de datos,Bosques de San Pablo,1
+7,C2,Análisis de datos,Cordoba,4
+7,C2,Análisis de datos,Cucaracho,3
+7,C2,Análisis de datos,El Diamante,6
+7,C2,Análisis de datos,Facultad de Minas - Universidad Nacional,2
+7,C2,Análisis de datos,Fuente Clara,3
+7,C2,Análisis de datos,La Pilarica,3
+7,C2,Análisis de datos,Lopez de Mesa,6
+7,C2,Análisis de datos,Pajarito,6
+7,C2,Análisis de datos,Palenque,3
+7,C2,Análisis de datos,Robledo,11
+7,C2,Análisis de datos,San German,4
+7,C2,Análisis de datos,Santa Margarita,3
+7,C2,Análisis de datos,Villa Flora,6
+7,C2,Ciberseguridad,Aures No. 1,1
+7,C2,Ciberseguridad,Cordoba,1
+7,C2,Ciberseguridad,Cucaracho,3
+7,C2,Ciberseguridad,El Diamante,2
+7,C2,Ciberseguridad,Fuente Clara,1
+7,C2,Ciberseguridad,Pajarito,2
+7,C2,Ciberseguridad,Palenque,2
+7,C2,Ciberseguridad,Robledo,9
+7,C2,Ciberseguridad,San German,2
+7,C2,Ciberseguridad,Santa Margarita,3
+7,C2,Inteligencia artificial,Altamira,2
+7,C2,Inteligencia artificial,Aures No. 1,8
+7,C2,Inteligencia artificial,Aures No. 2,6
+7,C2,Inteligencia artificial,Bello Horizonte,5
+7,C2,Inteligencia artificial,Bosques de San Pablo,1
+7,C2,Inteligencia artificial,Cerro el Volador,1
+7,C2,Inteligencia artificial,Cordoba,3
+7,C2,Inteligencia artificial,Cucaracho,17
+7,C2,Inteligencia artificial,El Diamante,20
+7,C2,Inteligencia artificial,Fuente Clara,1
+7,C2,Inteligencia artificial,La Pilarica,5
+7,C2,Inteligencia artificial,Lopez de Mesa,3
+7,C2,Inteligencia artificial,Monteclaro,1
+7,C2,Inteligencia artificial,Nueva Villa de la Iguana,1
+7,C2,Inteligencia artificial,Olaya Herrera,1
+7,C2,Inteligencia artificial,Pajarito,12
+7,C2,Inteligencia artificial,Palenque,2
+7,C2,Inteligencia artificial,Robledo,24
+7,C2,Inteligencia artificial,San German,11
+7,C2,Inteligencia artificial,Santa Margarita,4
+7,C2,Inteligencia artificial,Villa Flora,10
+7,C2,Marketing digital,Altamira,1
+7,C2,Marketing digital,Aures No. 1,5
+7,C2,Marketing digital,Aures No. 2,2
+7,C2,Marketing digital,Bello Horizonte,1
+7,C2,Marketing digital,Cordoba,3
+7,C2,Marketing digital,Cucaracho,7
+7,C2,Marketing digital,El Diamante,7
+7,C2,Marketing digital,Fuente Clara,2
+7,C2,Marketing digital,La Pilarica,3
+7,C2,Marketing digital,Lopez de Mesa,1
+7,C2,Marketing digital,Nueva Villa de la Iguana,1
+7,C2,Marketing digital,Pajarito,8
+7,C2,Marketing digital,Palenque,1
+7,C2,Marketing digital,Robledo,11
+7,C2,Marketing digital,San German,5
+7,C2,Marketing digital,Santa Margarita,4
+7,C2,Marketing digital,Villa Flora,1
+7,C2,Nube e infraestructura,Altamira,1
+7,C2,Nube e infraestructura,Aures No. 2,2
+7,C2,Nube e infraestructura,Bello Horizonte,5
+7,C2,Nube e infraestructura,Cordoba,1
+7,C2,Nube e infraestructura,El Diamante,2
+7,C2,Nube e infraestructura,Lopez de Mesa,2
+7,C2,Nube e infraestructura,Palenque,2
+7,C2,Nube e infraestructura,San German,2
+7,C2,Nube e infraestructura,Villa Flora,2
+7,C2,Programación,Altamira,3
+7,C2,Programación,Aures No. 1,4
+7,C2,Programación,Aures No. 2,2
+7,C2,Programación,Bosques de San Pablo,1
+7,C2,Programación,Cordoba,3
+7,C2,Programación,Cucaracho,2
+7,C2,Programación,La Pilarica,1
+7,C2,Programación,Lopez de Mesa,1
+7,C2,Programación,Nueva Villa de la Iguana,1
+7,C2,Programación,Olaya Herrera,1
+7,C2,Programación,Pajarito,4
+7,C2,Programación,Palenque,5
+7,C2,Programación,Robledo,3
+7,C2,Programación,San German,3
+7,C2,Programación,Santa Margarita,7
+7,C2,Programación,Villa Flora,2
+8,C1,Análisis de datos,Batallon Girardot,1
+8,C1,Análisis de datos,El Pinal,5
+8,C1,Análisis de datos,Enciso,11
+8,C1,Análisis de datos,La Ladera,1
+8,C1,Análisis de datos,La Libertad,5
+8,C1,Análisis de datos,La Mansion,2
+8,C1,Análisis de datos,La Sierra,1
+8,C1,Análisis de datos,Las Estancias,2
+8,C1,Análisis de datos,Los Mangos,1
+8,C1,Análisis de datos,San Antonio,1
+8,C1,Análisis de datos,San Miguel,6
+8,C1,Análisis de datos,Trece de Noviembre,1
+8,C1,Análisis de datos,Villa Hermosa,9
+8,C1,Análisis de datos,Villa Lilliam,1
+8,C1,Análisis de datos,Villatina,3
+8,C1,Ciberseguridad,El Pinal,3
+8,C1,Ciberseguridad,Enciso,4
+8,C1,Ciberseguridad,La Ladera,2
+8,C1,Ciberseguridad,La Libertad,3
+8,C1,Ciberseguridad,La Mansion,2
+8,C1,Ciberseguridad,La Sierra,1
+8,C1,Ciberseguridad,Las Estancias,3
+8,C1,Ciberseguridad,Llanaditas,2
+8,C1,Ciberseguridad,Los Mangos,1
+8,C1,Ciberseguridad,San Miguel,1
+8,C1,Ciberseguridad,Sucre,2
+8,C1,Ciberseguridad,Villa Hermosa,4
+8,C1,Ciberseguridad,Villa Lilliam,2
+8,C1,Inteligencia artificial,Batallon Girardot,2
+8,C1,Inteligencia artificial,El Pinal,9
+8,C1,Inteligencia artificial,Enciso,22
+8,C1,Inteligencia artificial,La Ladera,9
+8,C1,Inteligencia artificial,La Mansion,11
+8,C1,Inteligencia artificial,Las Estancias,5
+8,C1,Inteligencia artificial,Llanaditas,2
+8,C1,Inteligencia artificial,Los Mangos,1
+8,C1,Inteligencia artificial,San Antonio,1
+8,C1,Inteligencia artificial,San Miguel,4
+8,C1,Inteligencia artificial,Sucre,6
+8,C1,Inteligencia artificial,Trece de Noviembre,5
+8,C1,Inteligencia artificial,Villa Hermosa,26
+8,C1,Inteligencia artificial,Villa Lilliam,3
+8,C1,Inteligencia artificial,Villatina,6
+8,C1,Marketing digital,El Pinal,8
+8,C1,Marketing digital,Enciso,11
+8,C1,Marketing digital,La Ladera,1
+8,C1,Marketing digital,La Mansion,8
+8,C1,Marketing digital,La Sierra,1
+8,C1,Marketing digital,Las Estancias,2
+8,C1,Marketing digital,Los Mangos,1
+8,C1,Marketing digital,Sucre,1
+8,C1,Marketing digital,Trece de Noviembre,3
+8,C1,Marketing digital,Villa Hermosa,4
+8,C1,Marketing digital,Villa Lilliam,4
+8,C1,Marketing digital,Villa Turbay,1
+8,C1,Marketing digital,Villatina,2
+8,C1,Nube e infraestructura,Enciso,1
+8,C1,Nube e infraestructura,La Libertad,1
+8,C1,Nube e infraestructura,Las Estancias,1
+8,C1,Nube e infraestructura,San Miguel,1
+8,C1,Nube e infraestructura,Sucre,3
+8,C1,Nube e infraestructura,Villa Hermosa,2
+8,C1,Programación,El Pinal,3
+8,C1,Programación,Enciso,4
+8,C1,Programación,La Libertad,2
+8,C1,Programación,La Mansion,3
+8,C1,Programación,La Sierra,2
+8,C1,Programación,Las Estancias,1
+8,C1,Programación,Llanaditas,1
+8,C1,Programación,San Miguel,2
+8,C1,Programación,Sucre,2
+8,C1,Programación,Trece de Noviembre,2
+8,C1,Programación,Villa Hermosa,14
+8,C1,Programación,Villa Lilliam,1
+8,C1,Programación,Villa Turbay,1
+8,C1,Programación,Villatina,1
+8,C2,Análisis de datos,Enciso,4
+8,C2,Análisis de datos,La Ladera,1
+8,C2,Análisis de datos,La Libertad,1
+8,C2,Análisis de datos,La Mansion,1
+8,C2,Análisis de datos,La Sierra,2
+8,C2,Análisis de datos,Llanaditas,1
+8,C2,Análisis de datos,Los Mangos,2
+8,C2,Análisis de datos,Sucre,2
+8,C2,Análisis de datos,Villa Hermosa,8
+8,C2,Análisis de datos,Villa Lilliam,2
+8,C2,Análisis de datos,Villatina,4
+8,C2,Ciberseguridad,El Pinal,1
+8,C2,Ciberseguridad,Enciso,2
+8,C2,Ciberseguridad,La Ladera,1
+8,C2,Ciberseguridad,La Libertad,3
+8,C2,Ciberseguridad,Trece de Noviembre,1
+8,C2,Ciberseguridad,Villa Hermosa,3
+8,C2,Ciberseguridad,Villatina,1
+8,C2,Inteligencia artificial,El Pinal,4
+8,C2,Inteligencia artificial,Enciso,17
+8,C2,Inteligencia artificial,La Ladera,1
+8,C2,Inteligencia artificial,La Libertad,2
+8,C2,Inteligencia artificial,La Mansion,5
+8,C2,Inteligencia artificial,La Sierra,3
+8,C2,Inteligencia artificial,Las Estancias,4
+8,C2,Inteligencia artificial,Llanaditas,5
+8,C2,Inteligencia artificial,Los Mangos,2
+8,C2,Inteligencia artificial,San Miguel,1
+8,C2,Inteligencia artificial,Sucre,1
+8,C2,Inteligencia artificial,Villa Hermosa,17
+8,C2,Inteligencia artificial,Villatina,2
+8,C2,Marketing digital,Batallon Girardot,1
+8,C2,Marketing digital,El Pinal,1
+8,C2,Marketing digital,Enciso,5
+8,C2,Marketing digital,La Libertad,1
+8,C2,Marketing digital,La Mansion,4
+8,C2,Marketing digital,Las Estancias,2
+8,C2,Marketing digital,Llanaditas,1
+8,C2,Marketing digital,Los Mangos,2
+8,C2,Marketing digital,San Antonio,1
+8,C2,Marketing digital,Sucre,1
+8,C2,Marketing digital,Trece de Noviembre,2
+8,C2,Marketing digital,Villa Hermosa,4
+8,C2,Marketing digital,Villa Lilliam,1
+8,C2,Nube e infraestructura,Enciso,1
+8,C2,Nube e infraestructura,La Sierra,1
+8,C2,Nube e infraestructura,Los Mangos,1
+8,C2,Programación,Enciso,4
+8,C2,Programación,La Ladera,2
+8,C2,Programación,La Mansion,1
+8,C2,Programación,Las Estancias,1
+8,C2,Programación,Llanaditas,1
+8,C2,Programación,San Antonio,1
+8,C2,Programación,San Miguel,1
+8,C2,Programación,Sucre,2
+8,C2,Programación,Villa Hermosa,3
+8,C2,Programación,Villa Lilliam,1
+8,C2,Programación,Villatina,1
+9,C1,Análisis de datos,Alejandro Echavarria,6
+9,C1,Análisis de datos,Asomadera No. 1,2
+9,C1,Análisis de datos,Barrios de Jesus,4
+9,C1,Análisis de datos,Bombona No. 2,13
+9,C1,Análisis de datos,Buenos Aires,41
+9,C1,Análisis de datos,Caicedo,2
+9,C1,Análisis de datos,Cataluña,7
+9,C1,Análisis de datos,El Salvador,19
+9,C1,Análisis de datos,Gerona,3
+9,C1,Análisis de datos,La Milagrosa,16
+9,C1,Análisis de datos,Loreto,3
+9,C1,Análisis de datos,Los Cerros - el Vergel,12
+9,C1,Análisis de datos,Miraflores,9
+9,C1,Ciberseguridad,Asomadera No. 1,1
+9,C1,Ciberseguridad,Barrios de Jesus,3
+9,C1,Ciberseguridad,Bombona No. 2,2
+9,C1,Ciberseguridad,Buenos Aires,8
+9,C1,Ciberseguridad,Caicedo,3
+9,C1,Ciberseguridad,Cataluña,1
+9,C1,Ciberseguridad,El Salvador,5
+9,C1,Ciberseguridad,Gerona,1
+9,C1,Ciberseguridad,Juan Pablo Ii,2
+9,C1,Ciberseguridad,La Milagrosa,4
+9,C1,Ciberseguridad,Loreto,5
+9,C1,Ciberseguridad,Miraflores,3
+9,C1,Inteligencia artificial,Alejandro Echavarria,3
+9,C1,Inteligencia artificial,Asomadera No. 1,5
+9,C1,Inteligencia artificial,Barrios de Jesus,18
+9,C1,Inteligencia artificial,Bombona No. 2,11
+9,C1,Inteligencia artificial,Buenos Aires,70
+9,C1,Inteligencia artificial,Caicedo,8
+9,C1,Inteligencia artificial,Cataluña,13
+9,C1,Inteligencia artificial,El Salvador,25
+9,C1,Inteligencia artificial,Gerona,3
+9,C1,Inteligencia artificial,Juan Pablo Ii,1
+9,C1,Inteligencia artificial,La Milagrosa,19
+9,C1,Inteligencia artificial,Loreto,10
+9,C1,Inteligencia artificial,Los Cerros - el Vergel,10
+9,C1,Inteligencia artificial,Miraflores,15
+9,C1,Inteligencia artificial,Ocho de Marzo,1
+9,C1,Marketing digital,Alejandro Echavarria,4
+9,C1,Marketing digital,Asomadera No. 1,3
+9,C1,Marketing digital,Asomadera No. 2,1
+9,C1,Marketing digital,Asomadera No. 3,1
+9,C1,Marketing digital,Barrios de Jesus,3
+9,C1,Marketing digital,Bombona No. 2,7
+9,C1,Marketing digital,Buenos Aires,22
+9,C1,Marketing digital,Caicedo,3
+9,C1,Marketing digital,Cataluña,3
+9,C1,Marketing digital,El Salvador,8
+9,C1,Marketing digital,Gerona,1
+9,C1,Marketing digital,Juan Pablo Ii,1
+9,C1,Marketing digital,La Milagrosa,13
+9,C1,Marketing digital,Loreto,9
+9,C1,Marketing digital,Los Cerros - el Vergel,3
+9,C1,Marketing digital,Miraflores,6
+9,C1,Marketing digital,Ocho de Marzo,2
+9,C1,Nube e infraestructura,Alejandro Echavarria,1
+9,C1,Nube e infraestructura,Barrios de Jesus,1
+9,C1,Nube e infraestructura,Bombona No. 2,2
+9,C1,Nube e infraestructura,Buenos Aires,5
+9,C1,Nube e infraestructura,Caicedo,1
+9,C1,Nube e infraestructura,Cataluña,3
+9,C1,Nube e infraestructura,El Salvador,2
+9,C1,Nube e infraestructura,Gerona,1
+9,C1,Nube e infraestructura,La Milagrosa,2
+9,C1,Nube e infraestructura,Loreto,1
+9,C1,Nube e infraestructura,Los Cerros - el Vergel,1
+9,C1,Nube e infraestructura,Ocho de Marzo,1
+9,C1,Programación,Alejandro Echavarria,3
+9,C1,Programación,Asomadera No. 1,3
+9,C1,Programación,Barrios de Jesus,4
+9,C1,Programación,Bombona No. 2,3
+9,C1,Programación,Buenos Aires,14
+9,C1,Programación,Caicedo,3
+9,C1,Programación,Cataluña,3
+9,C1,Programación,El Salvador,7
+9,C1,Programación,Gerona,2
+9,C1,Programación,La Milagrosa,5
+9,C1,Programación,Loreto,7
+9,C1,Programación,Los Cerros - el Vergel,3
+9,C1,Programación,Miraflores,5
+9,C1,Programación,Ocho de Marzo,1
+9,C2,Análisis de datos,Alejandro Echavarria,1
+9,C2,Análisis de datos,Asomadera No. 1,2
+9,C2,Análisis de datos,Barrios de Jesus,6
+9,C2,Análisis de datos,Bombona No. 2,3
+9,C2,Análisis de datos,Buenos Aires,15
+9,C2,Análisis de datos,Caicedo,3
+9,C2,Análisis de datos,El Salvador,11
+9,C2,Análisis de datos,La Milagrosa,7
+9,C2,Análisis de datos,Loreto,4
+9,C2,Análisis de datos,Los Cerros - el Vergel,2
+9,C2,Análisis de datos,Miraflores,3
+9,C2,Análisis de datos,Ocho de Marzo,1
+9,C2,Ciberseguridad,Bombona No. 2,3
+9,C2,Ciberseguridad,Buenos Aires,5
+9,C2,Ciberseguridad,Caicedo,1
+9,C2,Ciberseguridad,Cataluña,2
+9,C2,Ciberseguridad,El Salvador,1
+9,C2,Ciberseguridad,Gerona,1
+9,C2,Ciberseguridad,La Milagrosa,2
+9,C2,Ciberseguridad,Loreto,1
+9,C2,Ciberseguridad,Los Cerros - el Vergel,1
+9,C2,Ciberseguridad,Miraflores,2
+9,C2,Inteligencia artificial,Alejandro Echavarria,4
+9,C2,Inteligencia artificial,Asomadera No. 1,4
+9,C2,Inteligencia artificial,Asomadera No. 2,1
+9,C2,Inteligencia artificial,Asomadera No. 3,1
+9,C2,Inteligencia artificial,Barrios de Jesus,4
+9,C2,Inteligencia artificial,Bombona No. 2,8
+9,C2,Inteligencia artificial,Buenos Aires,27
+9,C2,Inteligencia artificial,Caicedo,7
+9,C2,Inteligencia artificial,Cataluña,3
+9,C2,Inteligencia artificial,El Salvador,4
+9,C2,Inteligencia artificial,Gerona,1
+9,C2,Inteligencia artificial,La Milagrosa,17
+9,C2,Inteligencia artificial,Loreto,4
+9,C2,Inteligencia artificial,Los Cerros - el Vergel,5
+9,C2,Inteligencia artificial,Miraflores,7
+9,C2,Marketing digital,Alejandro Echavarria,1
+9,C2,Marketing digital,Asomadera No. 2,1
+9,C2,Marketing digital,Asomadera No. 3,1
+9,C2,Marketing digital,Barrios de Jesus,3
+9,C2,Marketing digital,Bombona No. 2,2
+9,C2,Marketing digital,Buenos Aires,14
+9,C2,Marketing digital,Caicedo,3
+9,C2,Marketing digital,Cataluña,1
+9,C2,Marketing digital,El Salvador,5
+9,C2,Marketing digital,Gerona,1
+9,C2,Marketing digital,La Milagrosa,3
+9,C2,Marketing digital,Loreto,1
+9,C2,Marketing digital,Los Cerros - el Vergel,1
+9,C2,Marketing digital,Miraflores,2
+9,C2,Nube e infraestructura,Asomadera No. 1,2
+9,C2,Nube e infraestructura,Bombona No. 2,1
+9,C2,Nube e infraestructura,Buenos Aires,4
+9,C2,Nube e infraestructura,Caicedo,1
+9,C2,Nube e infraestructura,El Salvador,3
+9,C2,Nube e infraestructura,La Milagrosa,3
+9,C2,Nube e infraestructura,Loreto,1
+9,C2,Nube e infraestructura,Miraflores,1
+9,C2,Programación,Alejandro Echavarria,1
+9,C2,Programación,Barrios de Jesus,2
+9,C2,Programación,Bombona No. 2,2
+9,C2,Programación,Buenos Aires,6
+9,C2,Programación,Caicedo,1
+9,C2,Programación,Cataluña,1
+9,C2,Programación,El Salvador,2
+9,C2,Programación,Gerona,2
+9,C2,Programación,La Milagrosa,2
+9,C2,Programación,Miraflores,1
+10,C1,Análisis de datos,Barrio Colon,1
+10,C1,Análisis de datos,Bombona No. 1,8
+10,C1,Análisis de datos,Boston,21
+10,C1,Análisis de datos,El Chagualo,15
+10,C1,Análisis de datos,Jesus Nazareno,4
+10,C1,Análisis de datos,La Candelaria,2
+10,C1,Análisis de datos,Las Palmas,1
+10,C1,Análisis de datos,Los Angeles,2
+10,C1,Análisis de datos,Prado,11
+10,C1,Análisis de datos,San Diego,5
+10,C1,Ciberseguridad,Barrio Colon,1
+10,C1,Ciberseguridad,Bombona No. 1,2
+10,C1,Ciberseguridad,Boston,4
+10,C1,Ciberseguridad,El Chagualo,8
+10,C1,Ciberseguridad,La Candelaria,1
+10,C1,Ciberseguridad,Las Palmas,1
+10,C1,Ciberseguridad,Prado,1
+10,C1,Ciberseguridad,San Diego,2
+10,C1,Inteligencia artificial,Barrio Colon,3
+10,C1,Inteligencia artificial,Bombona No. 1,8
+10,C1,Inteligencia artificial,Boston,36
+10,C1,Inteligencia artificial,El Chagualo,7
+10,C1,Inteligencia artificial,Jesus Nazareno,2
+10,C1,Inteligencia artificial,La Candelaria,17
+10,C1,Inteligencia artificial,Las Palmas,7
+10,C1,Inteligencia artificial,Los Angeles,3
+10,C1,Inteligencia artificial,Perpetuo Socorro,1
+10,C1,Inteligencia artificial,Prado,11
+10,C1,Inteligencia artificial,San Diego,12
+10,C1,Inteligencia artificial,Villa Nueva,1
+10,C1,Marketing digital,Barrio Colon,1
+10,C1,Marketing digital,Bombona No. 1,5
+10,C1,Marketing digital,Boston,10
+10,C1,Marketing digital,El Chagualo,6
+10,C1,Marketing digital,La Candelaria,5
+10,C1,Marketing digital,Las Palmas,4
+10,C1,Marketing digital,Los Angeles,1
+10,C1,Marketing digital,Prado,2
+10,C1,Marketing digital,San Diego,7
+10,C1,Nube e infraestructura,Boston,2
+10,C1,Nube e infraestructura,El Chagualo,4
+10,C1,Nube e infraestructura,Jesus Nazareno,1
+10,C1,Nube e infraestructura,Prado,3
+10,C1,Nube e infraestructura,San Diego,1
+10,C1,Programación,Bombona No. 1,1
+10,C1,Programación,Boston,8
+10,C1,Programación,El Chagualo,8
+10,C1,Programación,Jesus Nazareno,1
+10,C1,Programación,La Candelaria,6
+10,C1,Programación,Las Palmas,3
+10,C1,Programación,Los Angeles,1
+10,C1,Programación,Prado,5
+10,C1,Programación,San Diego,2
+10,C2,Análisis de datos,Bombona No. 1,6
+10,C2,Análisis de datos,Boston,11
+10,C2,Análisis de datos,El Chagualo,17
+10,C2,Análisis de datos,Jesus Nazareno,3
+10,C2,Análisis de datos,La Candelaria,3
+10,C2,Análisis de datos,Las Palmas,4
+10,C2,Análisis de datos,Perpetuo Socorro,1
+10,C2,Análisis de datos,Prado,9
+10,C2,Análisis de datos,San Diego,1
+10,C2,Análisis de datos,Villa Nueva,1
+10,C2,Ciberseguridad,Barrio Colon,1
+10,C2,Ciberseguridad,Boston,2
+10,C2,Ciberseguridad,El Chagualo,6
+10,C2,Ciberseguridad,Las Palmas,4
+10,C2,Ciberseguridad,Los Angeles,1
+10,C2,Ciberseguridad,Prado,3
+10,C2,Ciberseguridad,San Diego,3
+10,C2,Inteligencia artificial,Barrio Colon,3
+10,C2,Inteligencia artificial,Bombona No. 1,6
+10,C2,Inteligencia artificial,Boston,18
+10,C2,Inteligencia artificial,El Chagualo,10
+10,C2,Inteligencia artificial,La Candelaria,10
+10,C2,Inteligencia artificial,Las Palmas,7
+10,C2,Inteligencia artificial,Los Angeles,1
+10,C2,Inteligencia artificial,Prado,8
+10,C2,Inteligencia artificial,San Diego,7
+10,C2,Inteligencia artificial,Villa Nueva,1
+10,C2,Marketing digital,Barrio Colon,2
+10,C2,Marketing digital,Bombona No. 1,4
+10,C2,Marketing digital,Boston,5
+10,C2,Marketing digital,El Chagualo,4
+10,C2,Marketing digital,La Candelaria,1
+10,C2,Marketing digital,Las Palmas,4
+10,C2,Marketing digital,Los Angeles,2
+10,C2,Marketing digital,Prado,1
+10,C2,Marketing digital,San Diego,2
+10,C2,Marketing digital,Villa Nueva,1
+10,C2,Nube e infraestructura,Boston,1
+10,C2,Nube e infraestructura,Jesus Nazareno,1
+10,C2,Nube e infraestructura,Prado,2
+10,C2,Programación,Barrio Colon,1
+10,C2,Programación,Bombona No. 1,1
+10,C2,Programación,Boston,3
+10,C2,Programación,El Chagualo,3
+10,C2,Programación,La Candelaria,1
+10,C2,Programación,Las Palmas,2
+10,C2,Programación,San Diego,2
+11,C1,Análisis de datos,Bolivariana,2
+11,C1,Análisis de datos,Carlos E. Restrepo,3
+11,C1,Análisis de datos,Cuarta Brigada,2
+11,C1,Análisis de datos,El Velodromo,5
+11,C1,Análisis de datos,Estadio,4
+11,C1,Análisis de datos,Florida Nueva,5
+11,C1,Análisis de datos,La Castellana,8
+11,C1,Análisis de datos,Las Acacias,1
+11,C1,Análisis de datos,Laureles,24
+11,C1,Análisis de datos,Lorena,2
+11,C1,Análisis de datos,Los Colores,14
+11,C1,Análisis de datos,Los Conquistadores,9
+11,C1,Análisis de datos,Naranjal,1
+11,C1,Análisis de datos,San Joaquin,9
+11,C1,Análisis de datos,Suramericana,3
+11,C1,Ciberseguridad,Carlos E. Restrepo,4
+11,C1,Ciberseguridad,Cuarta Brigada,1
+11,C1,Ciberseguridad,El Velodromo,1
+11,C1,Ciberseguridad,Estadio,4
+11,C1,Ciberseguridad,Florida Nueva,1
+11,C1,Ciberseguridad,Las Acacias,1
+11,C1,Ciberseguridad,Laureles,5
+11,C1,Ciberseguridad,Lorena,2
+11,C1,Ciberseguridad,Los Colores,8
+11,C1,Ciberseguridad,Los Conquistadores,2
+11,C1,Ciberseguridad,San Joaquin,2
+11,C1,Inteligencia artificial,Bolivariana,2
+11,C1,Inteligencia artificial,Carlos E. Restrepo,9
+11,C1,Inteligencia artificial,Cuarta Brigada,1
+11,C1,Inteligencia artificial,El Velodromo,9
+11,C1,Inteligencia artificial,Estadio,19
+11,C1,Inteligencia artificial,Florida Nueva,14
+11,C1,Inteligencia artificial,La Castellana,29
+11,C1,Inteligencia artificial,Las Acacias,1
+11,C1,Inteligencia artificial,Laureles,65
+11,C1,Inteligencia artificial,Lorena,9
+11,C1,Inteligencia artificial,Los Colores,47
+11,C1,Inteligencia artificial,Los Conquistadores,19
+11,C1,Inteligencia artificial,Naranjal,3
+11,C1,Inteligencia artificial,San Joaquin,17
+11,C1,Inteligencia artificial,Suramericana,5
+11,C1,Marketing digital,Bolivariana,2
+11,C1,Marketing digital,Carlos E. Restrepo,6
+11,C1,Marketing digital,El Velodromo,8
+11,C1,Marketing digital,Estadio,4
+11,C1,Marketing digital,Florida Nueva,7
+11,C1,Marketing digital,La Castellana,11
+11,C1,Marketing digital,Las Acacias,1
+11,C1,Marketing digital,Laureles,36
+11,C1,Marketing digital,Lorena,1
+11,C1,Marketing digital,Los Colores,10
+11,C1,Marketing digital,Los Conquistadores,6
+11,C1,Marketing digital,San Joaquin,6
+11,C1,Marketing digital,Suramericana,1
+11,C1,Nube e infraestructura,Bolivariana,2
+11,C1,Nube e infraestructura,Estadio,1
+11,C1,Nube e infraestructura,Florida Nueva,1
+11,C1,Nube e infraestructura,La Castellana,2
+11,C1,Nube e infraestructura,Laureles,3
+11,C1,Nube e infraestructura,Los Colores,3
+11,C1,Nube e infraestructura,Los Conquistadores,3
+11,C1,Nube e infraestructura,San Joaquin,3
+11,C1,Programación,Carlos E. Restrepo,2
+11,C1,Programación,El Velodromo,3
+11,C1,Programación,Estadio,5
+11,C1,Programación,Florida Nueva,4
+11,C1,Programación,La Castellana,3
+11,C1,Programación,Laureles,12
+11,C1,Programación,Los Colores,9
+11,C1,Programación,Los Conquistadores,5
+11,C1,Programación,San Joaquin,5
+11,C2,Análisis de datos,Bolivariana,1
+11,C2,Análisis de datos,Carlos E. Restrepo,3
+11,C2,Análisis de datos,El Velodromo,1
+11,C2,Análisis de datos,Estadio,2
+11,C2,Análisis de datos,Florida Nueva,2
+11,C2,Análisis de datos,La Castellana,4
+11,C2,Análisis de datos,Las Acacias,1
+11,C2,Análisis de datos,Laureles,8
+11,C2,Análisis de datos,Lorena,3
+11,C2,Análisis de datos,Los Colores,7
+11,C2,Análisis de datos,Los Conquistadores,2
+11,C2,Análisis de datos,Naranjal,1
+11,C2,Análisis de datos,San Joaquin,4
+11,C2,Análisis de datos,Suramericana,3
+11,C2,Ciberseguridad,Carlos E. Restrepo,1
+11,C2,Ciberseguridad,El Velodromo,1
+11,C2,Ciberseguridad,La Castellana,2
+11,C2,Ciberseguridad,Laureles,1
+11,C2,Ciberseguridad,Lorena,1
+11,C2,Ciberseguridad,Los Colores,3
+11,C2,Ciberseguridad,Los Conquistadores,2
+11,C2,Ciberseguridad,San Joaquin,1
+11,C2,Inteligencia artificial,Bolivariana,1
+11,C2,Inteligencia artificial,Carlos E. Restrepo,2
+11,C2,Inteligencia artificial,El Velodromo,4
+11,C2,Inteligencia artificial,Estadio,8
+11,C2,Inteligencia artificial,Florida Nueva,7
+11,C2,Inteligencia artificial,La Castellana,12
+11,C2,Inteligencia artificial,Las Acacias,3
+11,C2,Inteligencia artificial,Laureles,18
+11,C2,Inteligencia artificial,Lorena,2
+11,C2,Inteligencia artificial,Los Colores,21
+11,C2,Inteligencia artificial,Los Conquistadores,6
+11,C2,Inteligencia artificial,Naranjal,1
+11,C2,Inteligencia artificial,San Joaquin,6
+11,C2,Inteligencia artificial,Suramericana,2
+11,C2,Marketing digital,Carlos E. Restrepo,2
+11,C2,Marketing digital,El Velodromo,1
+11,C2,Marketing digital,Estadio,4
+11,C2,Marketing digital,Florida Nueva,2
+11,C2,Marketing digital,La Castellana,4
+11,C2,Marketing digital,Las Acacias,1
+11,C2,Marketing digital,Laureles,5
+11,C2,Marketing digital,Lorena,3
+11,C2,Marketing digital,Los Colores,5
+11,C2,Marketing digital,Los Conquistadores,1
+11,C2,Marketing digital,San Joaquin,5
+11,C2,Marketing digital,Suramericana,1
+11,C2,Nube e infraestructura,Carlos E. Restrepo,1
+11,C2,Nube e infraestructura,Estadio,2
+11,C2,Nube e infraestructura,Laureles,3
+11,C2,Nube e infraestructura,Lorena,1
+11,C2,Nube e infraestructura,Los Colores,6
+11,C2,Nube e infraestructura,Los Conquistadores,4
+11,C2,Nube e infraestructura,San Joaquin,2
+11,C2,Nube e infraestructura,Suramericana,2
+11,C2,Programación,Bolivariana,1
+11,C2,Programación,Estadio,1
+11,C2,Programación,Las Acacias,1
+11,C2,Programación,Laureles,3
+11,C2,Programación,Los Colores,5
+12,C1,Análisis de datos,Barrio Cristobal,8
+12,C1,Análisis de datos,Calasanz,28
+12,C1,Análisis de datos,Calasanz Parte Alta,24
+12,C1,Análisis de datos,Campo Alegre,2
+12,C1,Análisis de datos,El Danubio,3
+12,C1,Análisis de datos,La America,11
+12,C1,Análisis de datos,La Floresta,6
+12,C1,Análisis de datos,Los Pinos,1
+12,C1,Análisis de datos,Santa Lucia,5
+12,C1,Análisis de datos,Santa Monica,13
+12,C1,Análisis de datos,Santa Teresita,3
+12,C1,Análisis de datos,Simon Bolivar,8
+12,C1,Ciberseguridad,Barrio Cristobal,2
+12,C1,Ciberseguridad,Calasanz,4
+12,C1,Ciberseguridad,Calasanz Parte Alta,3
+12,C1,Ciberseguridad,El Danubio,1
+12,C1,Ciberseguridad,La America,4
+12,C1,Ciberseguridad,La Floresta,2
+12,C1,Ciberseguridad,Los Pinos,1
+12,C1,Ciberseguridad,Santa Lucia,1
+12,C1,Ciberseguridad,Santa Monica,8
+12,C1,Ciberseguridad,Simon Bolivar,2
+12,C1,Inteligencia artificial,Barrio Cristobal,5
+12,C1,Inteligencia artificial,Calasanz,58
+12,C1,Inteligencia artificial,Calasanz Parte Alta,30
+12,C1,Inteligencia artificial,Campo Alegre,3
+12,C1,Inteligencia artificial,El Danubio,4
+12,C1,Inteligencia artificial,Ferrini,4
+12,C1,Inteligencia artificial,La America,30
+12,C1,Inteligencia artificial,La Floresta,21
+12,C1,Inteligencia artificial,Los Pinos,4
+12,C1,Inteligencia artificial,Santa Lucia,16
+12,C1,Inteligencia artificial,Santa Monica,21
+12,C1,Inteligencia artificial,Santa Teresita,6
+12,C1,Inteligencia artificial,Simon Bolivar,6
+12,C1,Marketing digital,Barrio Cristobal,4
+12,C1,Marketing digital,Calasanz,19
+12,C1,Marketing digital,Calasanz Parte Alta,8
+12,C1,Marketing digital,El Danubio,1
+12,C1,Marketing digital,Ferrini,1
+12,C1,Marketing digital,La America,13
+12,C1,Marketing digital,La Floresta,4
+12,C1,Marketing digital,Los Pinos,1
+12,C1,Marketing digital,Santa Lucia,9
+12,C1,Marketing digital,Santa Monica,10
+12,C1,Marketing digital,Santa Teresita,7
+12,C1,Marketing digital,Simon Bolivar,5
+12,C1,Nube e infraestructura,Barrio Cristobal,1
+12,C1,Nube e infraestructura,Calasanz,4
+12,C1,Nube e infraestructura,Calasanz Parte Alta,4
+12,C1,Nube e infraestructura,Campo Alegre,1
+12,C1,Nube e infraestructura,El Danubio,1
+12,C1,Nube e infraestructura,La America,1
+12,C1,Nube e infraestructura,La Floresta,2
+12,C1,Nube e infraestructura,Santa Lucia,4
+12,C1,Nube e infraestructura,Santa Monica,2
+12,C1,Nube e infraestructura,Simon Bolivar,1
+12,C1,Programación,Barrio Cristobal,2
+12,C1,Programación,Calasanz,3
+12,C1,Programación,Calasanz Parte Alta,8
+12,C1,Programación,Campo Alegre,1
+12,C1,Programación,El Danubio,4
+12,C1,Programación,La America,2
+12,C1,Programación,La Floresta,3
+12,C1,Programación,Santa Lucia,5
+12,C1,Programación,Santa Monica,10
+12,C1,Programación,Santa Teresita,1
+12,C1,Programación,Simon Bolivar,2
+12,C2,Análisis de datos,Calasanz,9
+12,C2,Análisis de datos,Calasanz Parte Alta,3
+12,C2,Análisis de datos,Campo Alegre,1
+12,C2,Análisis de datos,El Danubio,1
+12,C2,Análisis de datos,La America,2
+12,C2,Análisis de datos,La Floresta,7
+12,C2,Análisis de datos,Santa Lucia,8
+12,C2,Análisis de datos,Santa Monica,4
+12,C2,Análisis de datos,Santa Teresita,3
+12,C2,Análisis de datos,Simon Bolivar,1
+12,C2,Ciberseguridad,Barrio Cristobal,2
+12,C2,Ciberseguridad,Calasanz,4
+12,C2,Ciberseguridad,Calasanz Parte Alta,2
+12,C2,Ciberseguridad,La America,2
+12,C2,Ciberseguridad,La Floresta,2
+12,C2,Ciberseguridad,Santa Monica,1
+12,C2,Ciberseguridad,Simon Bolivar,1
+12,C2,Inteligencia artificial,Barrio Cristobal,5
+12,C2,Inteligencia artificial,Calasanz,23
+12,C2,Inteligencia artificial,Calasanz Parte Alta,13
+12,C2,Inteligencia artificial,Campo Alegre,1
+12,C2,Inteligencia artificial,El Danubio,2
+12,C2,Inteligencia artificial,La America,7
+12,C2,Inteligencia artificial,La Floresta,9
+12,C2,Inteligencia artificial,Los Pinos,1
+12,C2,Inteligencia artificial,Santa Lucia,6
+12,C2,Inteligencia artificial,Santa Monica,9
+12,C2,Inteligencia artificial,Santa Teresita,5
+12,C2,Inteligencia artificial,Simon Bolivar,6
+12,C2,Marketing digital,Barrio Cristobal,2
+12,C2,Marketing digital,Calasanz,10
+12,C2,Marketing digital,El Danubio,3
+12,C2,Marketing digital,La America,8
+12,C2,Marketing digital,La Floresta,3
+12,C2,Marketing digital,Los Pinos,1
+12,C2,Marketing digital,Santa Lucia,2
+12,C2,Marketing digital,Santa Monica,2
+12,C2,Marketing digital,Santa Teresita,2
+12,C2,Marketing digital,Simon Bolivar,2
+12,C2,Nube e infraestructura,Calasanz,1
+12,C2,Nube e infraestructura,Calasanz Parte Alta,1
+12,C2,Nube e infraestructura,Campo Alegre,2
+12,C2,Nube e infraestructura,Ferrini,2
+12,C2,Nube e infraestructura,La America,1
+12,C2,Nube e infraestructura,Santa Lucia,2
+12,C2,Nube e infraestructura,Simon Bolivar,1
+12,C2,Programación,Barrio Cristobal,2
+12,C2,Programación,Calasanz,1
+12,C2,Programación,Calasanz Parte Alta,3
+12,C2,Programación,El Danubio,3
+12,C2,Programación,Ferrini,1
+12,C2,Programación,La Floresta,2
+12,C2,Programación,Los Pinos,1
+12,C2,Programación,Santa Lucia,3
+12,C2,Programación,Santa Monica,1
+12,C2,Programación,Santa Teresita,1
+13,C1,Análisis de datos,Antonio Nariño,6
+13,C1,Análisis de datos,Belencito,2
+13,C1,Análisis de datos,Betania,2
+13,C1,Análisis de datos,Blanquizal,4
+13,C1,Análisis de datos,Eduardo Santos,4
+13,C1,Análisis de datos,El Corazon,2
+13,C1,Análisis de datos,El Pesebre,1
+13,C1,Análisis de datos,El Salado,4
+13,C1,Análisis de datos,El Socorro,5
+13,C1,Análisis de datos,Juan Xxiii - la Quiebra,2
+13,C1,Análisis de datos,La Pradera,5
+13,C1,Análisis de datos,Las Independencias,2
+13,C1,Análisis de datos,Los Alcazares,2
+13,C1,Análisis de datos,Metropolitano,2
+13,C1,Análisis de datos,Nuevos Conquistadores,1
+13,C1,Análisis de datos,San Javier No. 1,8
+13,C1,Análisis de datos,Santa Rosa de Lima,6
+13,C1,Análisis de datos,Veinte de Julio,14
+13,C1,Ciberseguridad,Antonio Nariño,1
+13,C1,Ciberseguridad,Belencito,1
+13,C1,Ciberseguridad,Blanquizal,3
+13,C1,Ciberseguridad,El Corazon,1
+13,C1,Ciberseguridad,El Salado,1
+13,C1,Ciberseguridad,El Socorro,5
+13,C1,Ciberseguridad,La Pradera,2
+13,C1,Ciberseguridad,Las Independencias,1
+13,C1,Ciberseguridad,Los Alcazares,1
+13,C1,Ciberseguridad,Metropolitano,1
+13,C1,Ciberseguridad,Nuevos Conquistadores,1
+13,C1,Ciberseguridad,San Javier No. 1,6
+13,C1,Ciberseguridad,Veinte de Julio,4
+13,C1,Inteligencia artificial,Antonio Nariño,9
+13,C1,Inteligencia artificial,Belencito,14
+13,C1,Inteligencia artificial,Betania,1
+13,C1,Inteligencia artificial,Blanquizal,8
+13,C1,Inteligencia artificial,Eduardo Santos,1
+13,C1,Inteligencia artificial,El Corazon,5
+13,C1,Inteligencia artificial,El Pesebre,2
+13,C1,Inteligencia artificial,El Salado,4
+13,C1,Inteligencia artificial,El Socorro,9
+13,C1,Inteligencia artificial,Juan Xxiii - la Quiebra,1
+13,C1,Inteligencia artificial,La Pradera,9
+13,C1,Inteligencia artificial,Las Independencias,1
+13,C1,Inteligencia artificial,Los Alcazares,4
+13,C1,Inteligencia artificial,Metropolitano,2
+13,C1,Inteligencia artificial,San Javier No. 1,27
+13,C1,Inteligencia artificial,San Javier No. 2,8
+13,C1,Inteligencia artificial,Santa Rosa de Lima,2
+13,C1,Inteligencia artificial,Veinte de Julio,11
+13,C1,Marketing digital,Antonio Nariño,7
+13,C1,Marketing digital,Belencito,3
+13,C1,Marketing digital,Betania,1
+13,C1,Marketing digital,Blanquizal,1
+13,C1,Marketing digital,Eduardo Santos,2
+13,C1,Marketing digital,El Corazon,1
+13,C1,Marketing digital,El Pesebre,1
+13,C1,Marketing digital,El Salado,2
+13,C1,Marketing digital,El Socorro,7
+13,C1,Marketing digital,Juan Xxiii - la Quiebra,4
+13,C1,Marketing digital,La Pradera,6
+13,C1,Marketing digital,Los Alcazares,2
+13,C1,Marketing digital,Metropolitano,3
+13,C1,Marketing digital,Nuevos Conquistadores,2
+13,C1,Marketing digital,San Javier No. 1,12
+13,C1,Marketing digital,San Javier No. 2,4
+13,C1,Marketing digital,Santa Rosa de Lima,3
+13,C1,Marketing digital,Veinte de Julio,4
+13,C1,Nube e infraestructura,Antonio Nariño,1
+13,C1,Nube e infraestructura,Belencito,3
+13,C1,Nube e infraestructura,Betania,2
+13,C1,Nube e infraestructura,Blanquizal,1
+13,C1,Nube e infraestructura,El Corazon,1
+13,C1,Nube e infraestructura,El Salado,1
+13,C1,Nube e infraestructura,El Socorro,4
+13,C1,Nube e infraestructura,Juan Xxiii - la Quiebra,1
+13,C1,Nube e infraestructura,Veinte de Julio,1
+13,C1,Programación,Antonio Nariño,1
+13,C1,Programación,Belencito,2
+13,C1,Programación,Eduardo Santos,3
+13,C1,Programación,El Corazon,2
+13,C1,Programación,El Pesebre,2
+13,C1,Programación,El Salado,2
+13,C1,Programación,El Socorro,4
+13,C1,Programación,Juan Xxiii - la Quiebra,2
+13,C1,Programación,La Pradera,7
+13,C1,Programación,Los Alcazares,3
+13,C1,Programación,Metropolitano,1
+13,C1,Programación,Nuevos Conquistadores,1
+13,C1,Programación,San Javier No. 1,6
+13,C1,Programación,San Javier No. 2,1
+13,C1,Programación,Santa Rosa de Lima,2
+13,C2,Análisis de datos,Antonio Nariño,4
+13,C2,Análisis de datos,Belencito,3
+13,C2,Análisis de datos,El Corazon,1
+13,C2,Análisis de datos,El Pesebre,1
+13,C2,Análisis de datos,El Salado,4
+13,C2,Análisis de datos,El Socorro,1
+13,C2,Análisis de datos,Juan Xxiii - la Quiebra,3
+13,C2,Análisis de datos,La Pradera,4
+13,C2,Análisis de datos,Las Independencias,1
+13,C2,Análisis de datos,Los Alcazares,2
+13,C2,Análisis de datos,San Javier No. 1,9
+13,C2,Análisis de datos,Santa Rosa de Lima,2
+13,C2,Análisis de datos,Veinte de Julio,2
+13,C2,Ciberseguridad,Antonio Nariño,2
+13,C2,Ciberseguridad,Belencito,1
+13,C2,Ciberseguridad,Betania,1
+13,C2,Ciberseguridad,El Pesebre,1
+13,C2,Ciberseguridad,El Socorro,1
+13,C2,Ciberseguridad,Las Independencias,2
+13,C2,Ciberseguridad,Los Alcazares,1
+13,C2,Ciberseguridad,San Javier No. 1,1
+13,C2,Ciberseguridad,San Javier No. 2,3
+13,C2,Inteligencia artificial,Antonio Nariño,3
+13,C2,Inteligencia artificial,Belencito,11
+13,C2,Inteligencia artificial,Betania,2
+13,C2,Inteligencia artificial,Blanquizal,4
+13,C2,Inteligencia artificial,Eduardo Santos,1
+13,C2,Inteligencia artificial,El Pesebre,4
+13,C2,Inteligencia artificial,El Salado,1
+13,C2,Inteligencia artificial,El Socorro,11
+13,C2,Inteligencia artificial,Juan Xxiii - la Quiebra,2
+13,C2,Inteligencia artificial,La Pradera,5
+13,C2,Inteligencia artificial,Las Independencias,1
+13,C2,Inteligencia artificial,Los Alcazares,5
+13,C2,Inteligencia artificial,Metropolitano,1
+13,C2,Inteligencia artificial,Nuevos Conquistadores,5
+13,C2,Inteligencia artificial,San Javier No. 1,15
+13,C2,Inteligencia artificial,San Javier No. 2,4
+13,C2,Inteligencia artificial,Santa Rosa de Lima,2
+13,C2,Inteligencia artificial,Veinte de Julio,3
+13,C2,Marketing digital,Antonio Nariño,1
+13,C2,Marketing digital,Belencito,6
+13,C2,Marketing digital,Blanquizal,2
+13,C2,Marketing digital,Eduardo Santos,1
+13,C2,Marketing digital,El Corazon,2
+13,C2,Marketing digital,El Pesebre,4
+13,C2,Marketing digital,El Salado,6
+13,C2,Marketing digital,El Socorro,3
+13,C2,Marketing digital,Juan Xxiii - la Quiebra,1
+13,C2,Marketing digital,La Pradera,5
+13,C2,Marketing digital,Las Independencias,1
+13,C2,Marketing digital,Metropolitano,2
+13,C2,Marketing digital,San Javier No. 1,4
+13,C2,Marketing digital,Santa Rosa de Lima,3
+13,C2,Marketing digital,Veinte de Julio,2
+13,C2,Nube e infraestructura,Belencito,2
+13,C2,Nube e infraestructura,El Salado,1
+13,C2,Nube e infraestructura,Juan Xxiii - la Quiebra,1
+13,C2,Nube e infraestructura,La Pradera,2
+13,C2,Nube e infraestructura,Los Alcazares,1
+13,C2,Nube e infraestructura,San Javier No. 1,2
+13,C2,Nube e infraestructura,San Javier No. 2,1
+13,C2,Nube e infraestructura,Veinte de Julio,2
+13,C2,Programación,Belencito,1
+13,C2,Programación,Blanquizal,4
+13,C2,Programación,Eduardo Santos,1
+13,C2,Programación,El Salado,3
+13,C2,Programación,El Socorro,2
+13,C2,Programación,La Pradera,3
+13,C2,Programación,Los Alcazares,1
+13,C2,Programación,Nuevos Conquistadores,2
+13,C2,Programación,San Javier No. 1,2
+13,C2,Programación,San Javier No. 2,2
+13,C2,Programación,Santa Rosa de Lima,2
+14,C1,Análisis de datos,Alejandria,4
+14,C1,Análisis de datos,Altos del Poblado,1
+14,C1,Análisis de datos,Barrio Colombia,2
+14,C1,Análisis de datos,Castropol,3
+14,C1,Análisis de datos,El Castillo,1
+14,C1,Análisis de datos,El Poblado,9
+14,C1,Análisis de datos,El Tesoro,1
+14,C1,Análisis de datos,La Aguacatala,3
+14,C1,Análisis de datos,La Florida,1
+14,C1,Análisis de datos,Las Lomas No. 1,3
+14,C1,Análisis de datos,Los Naranjos,1
+14,C1,Análisis de datos,Patio Bonito,7
+14,C1,Análisis de datos,Santa Maria de los Angeles,5
+14,C1,Análisis de datos,Villa Carlota,4
+14,C1,Ciberseguridad,Castropol,1
+14,C1,Ciberseguridad,El Poblado,2
+14,C1,Ciberseguridad,El Tesoro,1
+14,C1,Ciberseguridad,La Aguacatala,1
+14,C1,Ciberseguridad,Las Lomas No. 2,1
+14,C1,Ciberseguridad,Los Naranjos,1
+14,C1,Ciberseguridad,Patio Bonito,1
+14,C1,Ciberseguridad,San Lucas,1
+14,C1,Ciberseguridad,Santa Maria de los Angeles,1
+14,C1,Inteligencia artificial,Alejandria,6
+14,C1,Inteligencia artificial,Altos del Poblado,4
+14,C1,Inteligencia artificial,Barrio Colombia,5
+14,C1,Inteligencia artificial,Castropol,23
+14,C1,Inteligencia artificial,El Castillo,3
+14,C1,Inteligencia artificial,El Diamante No. 2,5
+14,C1,Inteligencia artificial,El Poblado,54
+14,C1,Inteligencia artificial,El Tesoro,17
+14,C1,Inteligencia artificial,La Aguacatala,12
+14,C1,Inteligencia artificial,La Florida,3
+14,C1,Inteligencia artificial,Lalinde,4
+14,C1,Inteligencia artificial,Las Lomas No. 2,1
+14,C1,Inteligencia artificial,Los Balsos No. 1,6
+14,C1,Inteligencia artificial,Los Balsos No. 2,2
+14,C1,Inteligencia artificial,Los Naranjos,3
+14,C1,Inteligencia artificial,Manila,2
+14,C1,Inteligencia artificial,Patio Bonito,5
+14,C1,Inteligencia artificial,San Lucas,13
+14,C1,Inteligencia artificial,Santa Maria de los Angeles,14
+14,C1,Inteligencia artificial,Villa Carlota,8
+14,C1,Marketing digital,Alejandria,3
+14,C1,Marketing digital,Altos del Poblado,3
+14,C1,Marketing digital,Barrio Colombia,3
+14,C1,Marketing digital,Castropol,5
+14,C1,Marketing digital,El Diamante No. 2,1
+14,C1,Marketing digital,El Poblado,12
+14,C1,Marketing digital,El Tesoro,8
+14,C1,Marketing digital,La Aguacatala,1
+14,C1,Marketing digital,Lalinde,1
+14,C1,Marketing digital,Las Lomas No. 1,4
+14,C1,Marketing digital,Los Balsos No. 1,4
+14,C1,Marketing digital,Los Balsos No. 2,1
+14,C1,Marketing digital,Los Naranjos,1
+14,C1,Marketing digital,Manila,2
+14,C1,Marketing digital,Patio Bonito,3
+14,C1,Marketing digital,San Lucas,5
+14,C1,Marketing digital,Santa Maria de los Angeles,5
+14,C1,Nube e infraestructura,El Diamante No. 2,1
+14,C1,Nube e infraestructura,El Poblado,1
+14,C1,Nube e infraestructura,La Florida,1
+14,C1,Nube e infraestructura,Los Balsos No. 1,2
+14,C1,Nube e infraestructura,Patio Bonito,1
+14,C1,Nube e infraestructura,Santa Maria de los Angeles,1
+14,C1,Programación,Altos del Poblado,1
+14,C1,Programación,Castropol,1
+14,C1,Programación,El Castillo,1
+14,C1,Programación,El Poblado,3
+14,C1,Programación,El Tesoro,2
+14,C1,Programación,Las Lomas No. 1,1
+14,C1,Programación,Los Balsos No. 2,1
+14,C1,Programación,Santa Maria de los Angeles,2
+14,C2,Análisis de datos,Barrio Colombia,1
+14,C2,Análisis de datos,Castropol,4
+14,C2,Análisis de datos,El Castillo,1
+14,C2,Análisis de datos,El Diamante No. 2,1
+14,C2,Análisis de datos,El Poblado,5
+14,C2,Análisis de datos,La Aguacatala,2
+14,C2,Análisis de datos,Los Balsos No. 2,1
+14,C2,Análisis de datos,Manila,1
+14,C2,Análisis de datos,Santa Maria de los Angeles,2
+14,C2,Ciberseguridad,Castropol,1
+14,C2,Ciberseguridad,El Poblado,2
+14,C2,Ciberseguridad,Los Balsos No. 2,1
+14,C2,Ciberseguridad,Patio Bonito,1
+14,C2,Ciberseguridad,San Lucas,2
+14,C2,Ciberseguridad,Villa Carlota,2
+14,C2,Inteligencia artificial,Alejandria,1
+14,C2,Inteligencia artificial,Altos del Poblado,3
+14,C2,Inteligencia artificial,Barrio Colombia,2
+14,C2,Inteligencia artificial,Castropol,9
+14,C2,Inteligencia artificial,El Diamante No. 2,3
+14,C2,Inteligencia artificial,El Poblado,18
+14,C2,Inteligencia artificial,El Tesoro,3
+14,C2,Inteligencia artificial,La Aguacatala,5
+14,C2,Inteligencia artificial,La Florida,2
+14,C2,Inteligencia artificial,Las Lomas No. 1,4
+14,C2,Inteligencia artificial,Las Lomas No. 2,1
+14,C2,Inteligencia artificial,Los Balsos No. 1,4
+14,C2,Inteligencia artificial,Los Balsos No. 2,2
+14,C2,Inteligencia artificial,Los Naranjos,1
+14,C2,Inteligencia artificial,Manila,3
+14,C2,Inteligencia artificial,Patio Bonito,2
+14,C2,Inteligencia artificial,San Lucas,2
+14,C2,Inteligencia artificial,Santa Maria de los Angeles,7
+14,C2,Inteligencia artificial,Villa Carlota,5
+14,C2,Marketing digital,Altos del Poblado,2
+14,C2,Marketing digital,Castropol,2
+14,C2,Marketing digital,El Castillo,1
+14,C2,Marketing digital,El Diamante No. 2,4
+14,C2,Marketing digital,El Poblado,3
+14,C2,Marketing digital,La Aguacatala,1
+14,C2,Marketing digital,Las Lomas No. 1,1
+14,C2,Marketing digital,Los Balsos No. 1,3
+14,C2,Marketing digital,Los Balsos No. 2,1
+14,C2,Marketing digital,Manila,2
+14,C2,Marketing digital,Patio Bonito,1
+14,C2,Marketing digital,San Lucas,2
+14,C2,Marketing digital,Santa Maria de los Angeles,3
+14,C2,Marketing digital,Simesa,1
+14,C2,Marketing digital,Villa Carlota,1
+14,C2,Nube e infraestructura,Barrio Colombia,1
+14,C2,Nube e infraestructura,El Poblado,2
+14,C2,Nube e infraestructura,El Tesoro,1
+14,C2,Nube e infraestructura,Los Balsos No. 1,2
+14,C2,Nube e infraestructura,Los Naranjos,1
+14,C2,Nube e infraestructura,San Lucas,1
+14,C2,Programación,Alejandria,1
+14,C2,Programación,Altos del Poblado,1
+14,C2,Programación,Castropol,1
+14,C2,Programación,El Poblado,3
+14,C2,Programación,El Tesoro,2
+14,C2,Programación,Los Balsos No. 2,1
+14,C2,Programación,Patio Bonito,1
+14,C2,Programación,Santa Maria de los Angeles,2
+14,C2,Programación,Villa Carlota,1
+15,C1,Análisis de datos,Campo Amor,9
+15,C1,Análisis de datos,Cristo Rey,6
+15,C1,Análisis de datos,El Rodeo,3
+15,C1,Análisis de datos,Guayabal,14
+15,C1,Análisis de datos,La Colina,9
+15,C1,Análisis de datos,Santa Fe,7
+15,C1,Análisis de datos,Trinidad,6
+15,C1,Ciberseguridad,Campo Amor,2
+15,C1,Ciberseguridad,Cristo Rey,2
+15,C1,Ciberseguridad,El Rodeo,2
+15,C1,Ciberseguridad,Guayabal,2
+15,C1,Ciberseguridad,La Colina,4
+15,C1,Inteligencia artificial,Campo Amor,12
+15,C1,Inteligencia artificial,Cristo Rey,19
+15,C1,Inteligencia artificial,El Rodeo,10
+15,C1,Inteligencia artificial,Guayabal,25
+15,C1,Inteligencia artificial,La Colina,20
+15,C1,Inteligencia artificial,Santa Fe,12
+15,C1,Inteligencia artificial,Trinidad,6
+15,C1,Marketing digital,Campo Amor,5
+15,C1,Marketing digital,Cristo Rey,5
+15,C1,Marketing digital,El Rodeo,3
+15,C1,Marketing digital,Guayabal,10
+15,C1,Marketing digital,La Colina,5
+15,C1,Marketing digital,Santa Fe,4
+15,C1,Marketing digital,Trinidad,2
+15,C1,Nube e infraestructura,Campo Amor,1
+15,C1,Nube e infraestructura,Cristo Rey,2
+15,C1,Nube e infraestructura,Guayabal,3
+15,C1,Nube e infraestructura,La Colina,1
+15,C1,Programación,Campo Amor,5
+15,C1,Programación,Cristo Rey,3
+15,C1,Programación,El Rodeo,4
+15,C1,Programación,Guayabal,8
+15,C1,Programación,La Colina,5
+15,C1,Programación,Parque Juan Pablo Ii,1
+15,C1,Programación,Santa Fe,3
+15,C1,Programación,Trinidad,1
+15,C2,Análisis de datos,Campo Amor,9
+15,C2,Análisis de datos,Cristo Rey,5
+15,C2,Análisis de datos,El Rodeo,4
+15,C2,Análisis de datos,Guayabal,8
+15,C2,Análisis de datos,La Colina,4
+15,C2,Análisis de datos,Santa Fe,2
+15,C2,Análisis de datos,Trinidad,1
+15,C2,Ciberseguridad,Campo Amor,1
+15,C2,Ciberseguridad,Cristo Rey,4
+15,C2,Ciberseguridad,Guayabal,2
+15,C2,Ciberseguridad,La Colina,4
+15,C2,Ciberseguridad,Santa Fe,3
+15,C2,Ciberseguridad,Trinidad,2
+15,C2,Inteligencia artificial,Campo Amor,14
+15,C2,Inteligencia artificial,Cristo Rey,9
+15,C2,Inteligencia artificial,El Rodeo,2
+15,C2,Inteligencia artificial,Guayabal,12
+15,C2,Inteligencia artificial,La Colina,9
+15,C2,Inteligencia artificial,Santa Fe,7
+15,C2,Inteligencia artificial,Trinidad,3
+15,C2,Marketing digital,Campo Amor,3
+15,C2,Marketing digital,Cristo Rey,4
+15,C2,Marketing digital,El Rodeo,2
+15,C2,Marketing digital,Guayabal,6
+15,C2,Marketing digital,La Colina,5
+15,C2,Marketing digital,Santa Fe,5
+15,C2,Marketing digital,Trinidad,6
+15,C2,Nube e infraestructura,Campo Amor,2
+15,C2,Nube e infraestructura,Cristo Rey,1
+15,C2,Nube e infraestructura,El Rodeo,1
+15,C2,Nube e infraestructura,Guayabal,1
+15,C2,Nube e infraestructura,La Colina,2
+15,C2,Programación,Campo Amor,1
+15,C2,Programación,Cristo Rey,2
+15,C2,Programación,El Rodeo,1
+15,C2,Programación,Guayabal,6
+15,C2,Programación,La Colina,1
+15,C2,Programación,Santa Fe,2
+15,C2,Programación,Tenche,1
+15,C2,Programación,Trinidad,3
+16,C1,Análisis de datos,Altavista,4
+16,C1,Análisis de datos,Belen,22
+16,C1,Análisis de datos,El Nogal - los Almendros,2
+16,C1,Análisis de datos,El Rincon,13
+16,C1,Análisis de datos,Fatima,4
+16,C1,Análisis de datos,Granada,1
+16,C1,Análisis de datos,La Gloria,9
+16,C1,Análisis de datos,La Hondonada,17
+16,C1,Análisis de datos,La Loma de los Bernal,22
+16,C1,Análisis de datos,La Mota,6
+16,C1,Análisis de datos,La Palma,6
+16,C1,Análisis de datos,Las Mercedes,4
+16,C1,Análisis de datos,Las Playas,4
+16,C1,Análisis de datos,Las Violetas,7
+16,C1,Análisis de datos,Los Alpes,8
+16,C1,Análisis de datos,Miravalle,1
+16,C1,Análisis de datos,Nueva Villa de Aburra,3
+16,C1,Análisis de datos,Rosales,6
+16,C1,Análisis de datos,San Bernardo,12
+16,C1,Ciberseguridad,Altavista,3
+16,C1,Ciberseguridad,Belen,10
+16,C1,Ciberseguridad,El Rincon,5
+16,C1,Ciberseguridad,Fatima,2
+16,C1,Ciberseguridad,Granada,1
+16,C1,Ciberseguridad,La Hondonada,2
+16,C1,Ciberseguridad,La Loma de los Bernal,6
+16,C1,Ciberseguridad,La Mota,3
+16,C1,Ciberseguridad,Las Mercedes,1
+16,C1,Ciberseguridad,Las Playas,2
+16,C1,Ciberseguridad,Las Violetas,2
+16,C1,Ciberseguridad,Los Alpes,3
+16,C1,Ciberseguridad,Miravalle,2
+16,C1,Ciberseguridad,Rosales,1
+16,C1,Ciberseguridad,San Bernardo,6
+16,C1,Inteligencia artificial,Altavista,15
+16,C1,Inteligencia artificial,Belen,82
+16,C1,Inteligencia artificial,Diego Echavarria,4
+16,C1,Inteligencia artificial,El Nogal - los Almendros,2
+16,C1,Inteligencia artificial,El Rincon,27
+16,C1,Inteligencia artificial,Fatima,13
+16,C1,Inteligencia artificial,Granada,3
+16,C1,Inteligencia artificial,La Gloria,5
+16,C1,Inteligencia artificial,La Hondonada,28
+16,C1,Inteligencia artificial,La Loma de los Bernal,58
+16,C1,Inteligencia artificial,La Mota,21
+16,C1,Inteligencia artificial,La Palma,7
+16,C1,Inteligencia artificial,Las Mercedes,12
+16,C1,Inteligencia artificial,Las Playas,15
+16,C1,Inteligencia artificial,Las Violetas,9
+16,C1,Inteligencia artificial,Los Alpes,14
+16,C1,Inteligencia artificial,Miravalle,6
+16,C1,Inteligencia artificial,Nueva Villa de Aburra,4
+16,C1,Inteligencia artificial,Rosales,18
+16,C1,Inteligencia artificial,San Bernardo,23
+16,C1,Marketing digital,Altavista,1
+16,C1,Marketing digital,Belen,34
+16,C1,Marketing digital,Diego Echavarria,1
+16,C1,Marketing digital,El Nogal - los Almendros,1
+16,C1,Marketing digital,El Rincon,10
+16,C1,Marketing digital,Fatima,5
+16,C1,Marketing digital,La Gloria,9
+16,C1,Marketing digital,La Hondonada,11
+16,C1,Marketing digital,La Loma de los Bernal,18
+16,C1,Marketing digital,La Mota,6
+16,C1,Marketing digital,La Palma,3
+16,C1,Marketing digital,Las Mercedes,4
+16,C1,Marketing digital,Las Playas,2
+16,C1,Marketing digital,Las Violetas,3
+16,C1,Marketing digital,Los Alpes,7
+16,C1,Marketing digital,Miravalle,8
+16,C1,Marketing digital,Nueva Villa de Aburra,3
+16,C1,Marketing digital,Rosales,2
+16,C1,Marketing digital,San Bernardo,11
+16,C1,Nube e infraestructura,Altavista,2
+16,C1,Nube e infraestructura,Belen,7
+16,C1,Nube e infraestructura,Diego Echavarria,1
+16,C1,Nube e infraestructura,El Rincon,2
+16,C1,Nube e infraestructura,Fatima,1
+16,C1,Nube e infraestructura,La Gloria,1
+16,C1,Nube e infraestructura,La Hondonada,4
+16,C1,Nube e infraestructura,La Loma de los Bernal,4
+16,C1,Nube e infraestructura,La Mota,2
+16,C1,Nube e infraestructura,Las Mercedes,1
+16,C1,Nube e infraestructura,Las Playas,1
+16,C1,Nube e infraestructura,Los Alpes,1
+16,C1,Nube e infraestructura,Rosales,1
+16,C1,Nube e infraestructura,San Bernardo,4
+16,C1,Programación,Altavista,3
+16,C1,Programación,Belen,19
+16,C1,Programación,Diego Echavarria,2
+16,C1,Programación,El Nogal - los Almendros,2
+16,C1,Programación,El Rincon,9
+16,C1,Programación,Fatima,4
+16,C1,Programación,Granada,1
+16,C1,Programación,La Gloria,1
+16,C1,Programación,La Hondonada,4
+16,C1,Programación,La Loma de los Bernal,8
+16,C1,Programación,La Mota,3
+16,C1,Programación,La Palma,2
+16,C1,Programación,Las Mercedes,2
+16,C1,Programación,Las Playas,4
+16,C1,Programación,Las Violetas,2
+16,C1,Programación,Los Alpes,5
+16,C1,Programación,Miravalle,4
+16,C1,Programación,Rosales,2
+16,C1,Programación,San Bernardo,8
+16,C2,Análisis de datos,Altavista,7
+16,C2,Análisis de datos,Belen,16
+16,C2,Análisis de datos,Cerro Nutibara,1
+16,C2,Análisis de datos,Diego Echavarria,3
+16,C2,Análisis de datos,El Nogal - los Almendros,2
+16,C2,Análisis de datos,El Rincon,11
+16,C2,Análisis de datos,Fatima,4
+16,C2,Análisis de datos,Granada,2
+16,C2,Análisis de datos,La Gloria,3
+16,C2,Análisis de datos,La Hondonada,7
+16,C2,Análisis de datos,La Loma de los Bernal,3
+16,C2,Análisis de datos,La Mota,6
+16,C2,Análisis de datos,La Palma,3
+16,C2,Análisis de datos,Las Mercedes,5
+16,C2,Análisis de datos,Las Playas,3
+16,C2,Análisis de datos,Las Violetas,3
+16,C2,Análisis de datos,Los Alpes,4
+16,C2,Análisis de datos,Rosales,6
+16,C2,Análisis de datos,San Bernardo,7
+16,C2,Ciberseguridad,Altavista,1
+16,C2,Ciberseguridad,Belen,5
+16,C2,Ciberseguridad,Diego Echavarria,2
+16,C2,Ciberseguridad,El Nogal - los Almendros,1
+16,C2,Ciberseguridad,El Rincon,2
+16,C2,Ciberseguridad,Fatima,1
+16,C2,Ciberseguridad,La Gloria,3
+16,C2,Ciberseguridad,La Hondonada,1
+16,C2,Ciberseguridad,Las Mercedes,1
+16,C2,Ciberseguridad,Las Playas,1
+16,C2,Ciberseguridad,Las Violetas,3
+16,C2,Ciberseguridad,Los Alpes,1
+16,C2,Ciberseguridad,Rosales,1
+16,C2,Ciberseguridad,San Bernardo,4
+16,C2,Inteligencia artificial,Altavista,11
+16,C2,Inteligencia artificial,Belen,45
+16,C2,Inteligencia artificial,Diego Echavarria,2
+16,C2,Inteligencia artificial,El Nogal - los Almendros,2
+16,C2,Inteligencia artificial,El Rincon,7
+16,C2,Inteligencia artificial,Fatima,3
+16,C2,Inteligencia artificial,Granada,3
+16,C2,Inteligencia artificial,La Gloria,3
+16,C2,Inteligencia artificial,La Hondonada,7
+16,C2,Inteligencia artificial,La Loma de los Bernal,24
+16,C2,Inteligencia artificial,La Mota,8
+16,C2,Inteligencia artificial,La Palma,5
+16,C2,Inteligencia artificial,Las Mercedes,9
+16,C2,Inteligencia artificial,Las Playas,12
+16,C2,Inteligencia artificial,Las Violetas,5
+16,C2,Inteligencia artificial,Los Alpes,8
+16,C2,Inteligencia artificial,Miravalle,4
+16,C2,Inteligencia artificial,Rosales,8
+16,C2,Inteligencia artificial,San Bernardo,16
+16,C2,Marketing digital,Belen,15
+16,C2,Marketing digital,Diego Echavarria,1
+16,C2,Marketing digital,El Nogal - los Almendros,1
+16,C2,Marketing digital,El Rincon,7
+16,C2,Marketing digital,Fatima,5
+16,C2,Marketing digital,Granada,1
+16,C2,Marketing digital,La Gloria,4
+16,C2,Marketing digital,La Hondonada,4
+16,C2,Marketing digital,La Loma de los Bernal,6
+16,C2,Marketing digital,La Mota,5
+16,C2,Marketing digital,La Palma,1
+16,C2,Marketing digital,Las Mercedes,2
+16,C2,Marketing digital,Las Violetas,2
+16,C2,Marketing digital,Los Alpes,2
+16,C2,Marketing digital,Nueva Villa de Aburra,1
+16,C2,Marketing digital,Rosales,2
+16,C2,Marketing digital,San Bernardo,6
+16,C2,Nube e infraestructura,Altavista,1
+16,C2,Nube e infraestructura,Belen,3
+16,C2,Nube e infraestructura,Fatima,1
+16,C2,Nube e infraestructura,La Hondonada,3
+16,C2,Nube e infraestructura,La Loma de los Bernal,1
+16,C2,Nube e infraestructura,La Palma,2
+16,C2,Nube e infraestructura,Las Mercedes,2
+16,C2,Nube e infraestructura,Las Playas,2
+16,C2,Nube e infraestructura,Las Violetas,1
+16,C2,Nube e infraestructura,Rosales,1
+16,C2,Nube e infraestructura,San Bernardo,1
+16,C2,Programación,Altavista,2
+16,C2,Programación,Belen,9
+16,C2,Programación,El Rincon,4
+16,C2,Programación,Fatima,3
+16,C2,Programación,La Gloria,3
+16,C2,Programación,La Hondonada,3
+16,C2,Programación,La Loma de los Bernal,5
+16,C2,Programación,La Mota,2
+16,C2,Programación,La Palma,1
+16,C2,Programación,Las Mercedes,1
+16,C2,Programación,Las Violetas,1
+16,C2,Programación,Miravalle,1
+16,C2,Programación,Nueva Villa de Aburra,1
+16,C2,Programación,Rosales,1
+16,C2,Programación,San Bernardo,5
+50,C1,Análisis de datos,La Aldea,3
+50,C1,Análisis de datos,La Frisola,1
+50,C1,Análisis de datos,La Potrera Parte Alta,1
+50,C1,Análisis de datos,La Sucia,1
+50,C1,Análisis de datos,La Volcana,1
+50,C1,Ciberseguridad,La Aldea,2
+50,C1,Ciberseguridad,La Aldea Parte Alta,1
+50,C1,Ciberseguridad,La Potrera Parte Alta,1
+50,C1,Ciberseguridad,La Volcana,2
+50,C1,Ciberseguridad,La Volcana Parte Alta,1
+50,C1,Inteligencia artificial,La Aldea,5
+50,C1,Inteligencia artificial,La Aldea Parte Alta,7
+50,C1,Inteligencia artificial,La Frisola,5
+50,C1,Inteligencia artificial,La Frisola Parte Alta,1
+50,C1,Inteligencia artificial,La Potrera,3
+50,C1,Inteligencia artificial,La Potrera Parte Alta,2
+50,C1,Inteligencia artificial,La Sucia,4
+50,C1,Inteligencia artificial,La Volcana,3
+50,C1,Inteligencia artificial,La Volcana Parte Alta,6
+50,C1,Marketing digital,La Aldea,8
+50,C1,Marketing digital,La Aldea Parte Alta,4
+50,C1,Marketing digital,La Frisola,1
+50,C1,Marketing digital,La Potrera,2
+50,C1,Marketing digital,La Potrera Parte Alta,2
+50,C1,Marketing digital,La Sucia,2
+50,C1,Marketing digital,La Volcana,1
+50,C1,Marketing digital,La Volcana Parte Alta,3
+50,C1,Programación,La Aldea,7
+50,C1,Programación,La Aldea Parte Alta,2
+50,C1,Programación,La Frisola,1
+50,C1,Programación,La Frisola Parte Alta,1
+50,C1,Programación,La Potrera,3
+50,C1,Programación,La Sucia,2
+50,C1,Programación,La Volcana,2
+50,C1,Programación,La Volcana Parte Alta,1
+50,C2,Ciberseguridad,La Frisola Parte Alta,1
+50,C2,Inteligencia artificial,La Aldea,1
+50,C2,Inteligencia artificial,La Frisola,1
+50,C2,Marketing digital,La Aldea,1
+50,C2,Marketing digital,La Potrera,1
+50,C2,Programación,La Volcana,1
+60,C1,Análisis de datos,Boqueron,1
+60,C1,Análisis de datos,El Llano,4
+60,C1,Análisis de datos,La Cuchilla,2
+60,C1,Análisis de datos,La Ilusion,1
+60,C1,Análisis de datos,La Loma,5
+60,C1,Análisis de datos,La Palma,1
+60,C1,Análisis de datos,La Pradera,1
+60,C1,Análisis de datos,Naranjal,1
+60,C1,Análisis de datos,Pajarito,12
+60,C1,Ciberseguridad,Boqueron,1
+60,C1,Ciberseguridad,La Cuchilla,1
+60,C1,Ciberseguridad,La Cumbre,1
+60,C1,Ciberseguridad,La Loma,1
+60,C1,Ciberseguridad,La Palma,1
+60,C1,Ciberseguridad,Pajarito,3
+60,C1,Inteligencia artificial,Boqueron,5
+60,C1,Inteligencia artificial,El Llano,6
+60,C1,Inteligencia artificial,La Cuchilla Parte Alta.,1
+60,C1,Inteligencia artificial,La Cumbre,1
+60,C1,Inteligencia artificial,La Ilusion,1
+60,C1,Inteligencia artificial,La Loma,5
+60,C1,Inteligencia artificial,La Palma,3
+60,C1,Inteligencia artificial,Naranjal,1
+60,C1,Inteligencia artificial,Pajarito,11
+60,C1,Marketing digital,Boqueron,1
+60,C1,Marketing digital,El Llano,5
+60,C1,Marketing digital,La Cuchilla,1
+60,C1,Marketing digital,La Cumbre,1
+60,C1,Marketing digital,La Loma,3
+60,C1,Marketing digital,La Palma,3
+60,C1,Marketing digital,Pajarito,7
+60,C1,Nube e infraestructura,El Llano,1
+60,C1,Nube e infraestructura,La Loma,1
+60,C1,Nube e infraestructura,Pajarito,1
+60,C1,Programación,Boqueron,2
+60,C1,Programación,El Llano,2
+60,C1,Programación,La Cumbre,2
+60,C1,Programación,La Loma,6
+60,C1,Programación,La Palma,3
+60,C1,Programación,Pajarito,6
+60,C2,Análisis de datos,Boqueron,2
+60,C2,Análisis de datos,La Ilusion,2
+60,C2,Análisis de datos,La Loma,3
+60,C2,Análisis de datos,La Palma,1
+60,C2,Análisis de datos,Naranjal,1
+60,C2,Análisis de datos,Pajarito,3
+60,C2,Ciberseguridad,La Palma,1
+60,C2,Ciberseguridad,Pajarito,1
+60,C2,Inteligencia artificial,Boqueron,1
+60,C2,Inteligencia artificial,El Picacho,1
+60,C2,Inteligencia artificial,La Loma,3
+60,C2,Inteligencia artificial,La Palma,3
+60,C2,Inteligencia artificial,Pajarito,3
+60,C2,Marketing digital,El Llano,2
+60,C2,Marketing digital,El Patio,1
+60,C2,Marketing digital,La Loma,2
+60,C2,Marketing digital,Pajarito,5
+60,C2,Programación,Boqueron,1
+60,C2,Programación,La Loma,5
+60,C2,Programación,Pajarito,4
+70,C1,Análisis de datos,El Corazon,1
+70,C1,Análisis de datos,El Manzanillo,2
+70,C1,Análisis de datos,La Esperanza,2
+70,C1,Análisis de datos,La Palma,1
+70,C1,Análisis de datos,La Perla,1
+70,C1,Ciberseguridad,El Manzanillo,1
+70,C1,Ciberseguridad,La Esperanza,1
+70,C1,Ciberseguridad,La Perla,1
+70,C1,Inteligencia artificial,El Corazon,1
+70,C1,Inteligencia artificial,El Manzanillo,3
+70,C1,Inteligencia artificial,La Esperanza,1
+70,C1,Marketing digital,El Corazon,1
+70,C1,Marketing digital,El Manzanillo,3
+70,C1,Marketing digital,El Morro,1
+70,C1,Marketing digital,La Palma,2
+70,C1,Marketing digital,La Perla,1
+70,C1,Nube e infraestructura,La Esperanza,1
+70,C1,Programación,La Esperanza,2
+70,C2,Análisis de datos,El Manzanillo,1
+70,C2,Análisis de datos,La Esperanza,2
+70,C2,Análisis de datos,La Perla,2
+70,C2,Ciberseguridad,El Corazon,1
+70,C2,Ciberseguridad,El Manzanillo,1
+70,C2,Ciberseguridad,El Morro,1
+70,C2,Inteligencia artificial,El Corazon,1
+70,C2,Inteligencia artificial,El Manzanillo,3
+70,C2,Inteligencia artificial,La Esperanza,1
+70,C2,Inteligencia artificial,La Perla,1
+70,C2,Marketing digital,La Esperanza,2
+70,C2,Marketing digital,La Perla,2
+80,C1,Análisis de datos,El Vergel,35
+80,C1,Análisis de datos,La Doctora,1
+80,C1,Análisis de datos,La Estrella,3
+80,C1,Análisis de datos,La Florida,6
+80,C1,Análisis de datos,La Verde,8
+80,C1,Análisis de datos,Montañita,1
+80,C1,Análisis de datos,Potrerito,6
+80,C1,Ciberseguridad,El Vergel,4
+80,C1,Ciberseguridad,La Estrella,4
+80,C1,Ciberseguridad,La Florida,2
+80,C1,Ciberseguridad,La Verde,1
+80,C1,Ciberseguridad,Montañita,1
+80,C1,Ciberseguridad,Potrerito,2
+80,C1,Inteligencia artificial,El Salado,2
+80,C1,Inteligencia artificial,El Vergel,55
+80,C1,Inteligencia artificial,La Estrella,13
+80,C1,Inteligencia artificial,La Florida,8
+80,C1,Inteligencia artificial,La Madera,2
+80,C1,Inteligencia artificial,La Verde,21
+80,C1,Inteligencia artificial,Montañita,6
+80,C1,Inteligencia artificial,Potrerito,9
+80,C1,Inteligencia artificial,Yarumalito,2
+80,C1,Marketing digital,El Salado,1
+80,C1,Marketing digital,El Vergel,15
+80,C1,Marketing digital,La Doctora,1
+80,C1,Marketing digital,La Estrella,4
+80,C1,Marketing digital,La Florida,6
+80,C1,Marketing digital,La Verde,9
+80,C1,Marketing digital,Montañita,2
+80,C1,Marketing digital,Yarumalito,1
+80,C1,Nube e infraestructura,El Salado,2
+80,C1,Nube e infraestructura,El Vergel,3
+80,C1,Nube e infraestructura,La Doctora,1
+80,C1,Nube e infraestructura,La Florida,1
+80,C1,Programación,El Vergel,17
+80,C1,Programación,La Doctora,1
+80,C1,Programación,La Estrella,3
+80,C1,Programación,La Florida,6
+80,C1,Programación,La Verde,7
+80,C1,Programación,Potrerito,2
+80,C2,Análisis de datos,El Salado,1
+80,C2,Análisis de datos,El Vergel,13
+80,C2,Análisis de datos,La Estrella,6
+80,C2,Análisis de datos,La Florida,4
+80,C2,Análisis de datos,La Verde,6
+80,C2,Análisis de datos,Montañita,3
+80,C2,Análisis de datos,Potrerito,1
+80,C2,Análisis de datos,Yarumalito,4
+80,C2,Ciberseguridad,El Salado,1
+80,C2,Ciberseguridad,El Vergel,4
+80,C2,Ciberseguridad,La Estrella,2
+80,C2,Ciberseguridad,La Verde,4
+80,C2,Ciberseguridad,Montañita,1
+80,C2,Ciberseguridad,Potrerito,1
+80,C2,Inteligencia artificial,El Salado,1
+80,C2,Inteligencia artificial,El Vergel,24
+80,C2,Inteligencia artificial,La Estrella,3
+80,C2,Inteligencia artificial,La Florida,2
+80,C2,Inteligencia artificial,La Verde,6
+80,C2,Inteligencia artificial,Montañita,2
+80,C2,Inteligencia artificial,Potrerito,3
+80,C2,Inteligencia artificial,Yarumalito,1
+80,C2,Marketing digital,El Vergel,16
+80,C2,Marketing digital,La Estrella,1
+80,C2,Marketing digital,La Verde,6
+80,C2,Marketing digital,Montañita,1
+80,C2,Marketing digital,Potrerito,1
+80,C2,Marketing digital,Yarumalito,1
+80,C2,Nube e infraestructura,El Vergel,6
+80,C2,Nube e infraestructura,La Doctora,1
+80,C2,Nube e infraestructura,Potrerito,1
+80,C2,Programación,El Vergel,7
+80,C2,Programación,La Estrella,3
+80,C2,Programación,La Florida,1
+80,C2,Programación,La Madera,1
+80,C2,Programación,La Verde,1
+90,C1,Análisis de datos,Barro Blanco,1
+90,C1,Análisis de datos,El Rosario,1
+90,C1,Análisis de datos,Media Luna,1
+90,C1,Análisis de datos,Piedra Gorda,2
+90,C1,Ciberseguridad,El Placer,1
+90,C1,Ciberseguridad,El Plan,1
+90,C1,Inteligencia artificial,El Cerro,3
+90,C1,Inteligencia artificial,El Llano,3
+90,C1,Inteligencia artificial,El Placer,5
+90,C1,Inteligencia artificial,El Plan,1
+90,C1,Inteligencia artificial,El Rosario,3
+90,C1,Inteligencia artificial,Piedra Gorda,3
+90,C1,Marketing digital,Barro Blanco,3
+90,C1,Marketing digital,El Placer,1
+90,C1,Marketing digital,El Plan,1
+90,C1,Marketing digital,El Rosario,3
+90,C1,Nube e infraestructura,Barro Blanco,1
+90,C1,Nube e infraestructura,El Llano,3
+90,C1,Nube e infraestructura,El Plan,1
+90,C1,Nube e infraestructura,Media Luna,1
+90,C1,Nube e infraestructura,Piedra Gorda,1
+90,C1,Programación,Barro Blanco,1
+90,C1,Programación,El Placer,2
+90,C1,Programación,El Rosario,1
+90,C1,Programación,Piedra Gorda,1
+90,C2,Análisis de datos,El Placer,2
+90,C2,Análisis de datos,El Rosario,1
+90,C2,Análisis de datos,La Palma,1
+90,C2,Análisis de datos,Media Luna,2
+90,C2,Análisis de datos,Piedra Gorda,2
+90,C2,Ciberseguridad,El Placer,1
+90,C2,Ciberseguridad,El Plan,1
+90,C2,Inteligencia artificial,Barro Blanco,1
+90,C2,Inteligencia artificial,El Placer,1
+90,C2,Inteligencia artificial,El Plan,4
+90,C2,Inteligencia artificial,Media Luna,1
+90,C2,Inteligencia artificial,Piedra Gorda,2
+90,C2,Marketing digital,Barro Blanco,1
+90,C2,Nube e infraestructura,El Placer,1
+90,C2,Nube e infraestructura,El Plan,1
+90,C2,Programación,El Plan,1
+90,C2,Programación,Media Luna,1
