@@ -124,6 +124,9 @@
     for (const el of document.querySelectorAll('#aviso-pocos')) el.hidden = !few;
     const lin = !!p.linea;
     for (const el of document.querySelectorAll('#h-lineas')) el.hidden = lin;
+    const rs = dash.data('resumen');
+    const sinC = rs.status === 'ok' && rs.data[0] ? rs.data[0].sin_comuna : 0;
+    for (const el of document.querySelectorAll('#sin-comuna')) el.hidden = !sinC;
   });
 
   const txt = (name, src, f) => dash.draw(name, (el) => {

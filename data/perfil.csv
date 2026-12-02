@@ -1,8 +1,4 @@
 cod,capa,linea,dimension,categoria,orden,estudiantes
-0,C1,Ciberseguridad,Sexo,No reporta,2,1
-0,C1,Nube e infraestructura,Sexo,No reporta,2,1
-0,C2,Análisis de datos,Sexo,No reporta,2,1
-0,C2,Inteligencia artificial,Sexo,Hombre,1,1
 1,C1,Análisis de datos,Sexo,Hombre,1,18
 1,C1,Análisis de datos,Sexo,Mujer,0,20
 1,C1,Ciberseguridad,Sexo,Hombre,1,13
@@ -101,17 +97,17 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 4,C2,Programación,Sexo,Mujer,0,8
 5,C1,Análisis de datos,Sexo,Hombre,1,54
 5,C1,Análisis de datos,Sexo,Mujer,0,72
-5,C1,Ciberseguridad,Sexo,Hombre,1,33
+5,C1,Ciberseguridad,Sexo,Hombre,1,34
 5,C1,Ciberseguridad,Sexo,Mujer,0,12
 5,C1,Inteligencia artificial,Sexo,Hombre,1,73
 5,C1,Inteligencia artificial,Sexo,Mujer,0,89
 5,C1,Marketing digital,Sexo,Hombre,1,24
 5,C1,Marketing digital,Sexo,Mujer,0,51
-5,C1,Nube e infraestructura,Sexo,Hombre,1,14
+5,C1,Nube e infraestructura,Sexo,Hombre,1,15
 5,C1,Nube e infraestructura,Sexo,Mujer,0,7
 5,C1,Programación,Sexo,Hombre,1,35
 5,C1,Programación,Sexo,Mujer,0,15
-5,C2,Análisis de datos,Sexo,Hombre,1,22
+5,C2,Análisis de datos,Sexo,Hombre,1,23
 5,C2,Análisis de datos,Sexo,Mujer,0,30
 5,C2,Ciberseguridad,Sexo,Hombre,1,19
 5,C2,Ciberseguridad,Sexo,Mujer,0,4
@@ -163,7 +159,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 7,C2,Análisis de datos,Sexo,Mujer,0,29
 7,C2,Ciberseguridad,Sexo,Hombre,1,23
 7,C2,Ciberseguridad,Sexo,Mujer,0,3
-7,C2,Inteligencia artificial,Sexo,Hombre,1,77
+7,C2,Inteligencia artificial,Sexo,Hombre,1,78
 7,C2,Inteligencia artificial,Sexo,Mujer,0,61
 7,C2,Marketing digital,Sexo,Hombre,1,26
 7,C2,Marketing digital,Sexo,Mujer,0,37
@@ -484,10 +480,6 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 90,C2,Nube e infraestructura,Sexo,Mujer,0,2
 90,C2,Programación,Sexo,Hombre,1,1
 90,C2,Programación,Sexo,Mujer,0,1
-0,C1,Ciberseguridad,Estrato,Sin dato,6,1
-0,C1,Nube e infraestructura,Estrato,Sin dato,6,1
-0,C2,Análisis de datos,Estrato,Sin dato,6,1
-0,C2,Inteligencia artificial,Estrato,Sin dato,6,1
 1,C1,Análisis de datos,Estrato,Estrato 1,0,12
 1,C1,Análisis de datos,Estrato,Estrato 2,1,25
 1,C1,Análisis de datos,Estrato,Estrato 3,2,1
@@ -625,7 +617,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 5,C1,Análisis de datos,Estrato,Estrato 4,3,1
 5,C1,Ciberseguridad,Estrato,Estrato 1,0,2
 5,C1,Ciberseguridad,Estrato,Estrato 2,1,6
-5,C1,Ciberseguridad,Estrato,Estrato 3,2,37
+5,C1,Ciberseguridad,Estrato,Estrato 3,2,38
 5,C1,Inteligencia artificial,Estrato,Estrato 1,0,1
 5,C1,Inteligencia artificial,Estrato,Estrato 2,1,32
 5,C1,Inteligencia artificial,Estrato,Estrato 3,2,127
@@ -634,12 +626,12 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 5,C1,Marketing digital,Estrato,Estrato 2,1,9
 5,C1,Marketing digital,Estrato,Estrato 3,2,65
 5,C1,Nube e infraestructura,Estrato,Estrato 2,1,4
-5,C1,Nube e infraestructura,Estrato,Estrato 3,2,17
+5,C1,Nube e infraestructura,Estrato,Estrato 3,2,18
 5,C1,Programación,Estrato,Estrato 1,0,1
 5,C1,Programación,Estrato,Estrato 2,1,14
 5,C1,Programación,Estrato,Estrato 3,2,35
 5,C2,Análisis de datos,Estrato,Estrato 2,1,12
-5,C2,Análisis de datos,Estrato,Estrato 3,2,40
+5,C2,Análisis de datos,Estrato,Estrato 3,2,41
 5,C2,Ciberseguridad,Estrato,Estrato 1,0,1
 5,C2,Ciberseguridad,Estrato,Estrato 2,1,2
 5,C2,Ciberseguridad,Estrato,Estrato 3,2,19
@@ -729,6 +721,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 7,C2,Inteligencia artificial,Estrato,Estrato 3,2,64
 7,C2,Inteligencia artificial,Estrato,Estrato 4,3,11
 7,C2,Inteligencia artificial,Estrato,Estrato 5,4,3
+7,C2,Inteligencia artificial,Estrato,Sin dato,6,1
 7,C2,Marketing digital,Estrato,Estrato 1,0,6
 7,C2,Marketing digital,Estrato,Estrato 2,1,26
 7,C2,Marketing digital,Estrato,Estrato 3,2,22
@@ -1293,10 +1286,6 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 90,C2,Nube e infraestructura,Estrato,Estrato 2,1,2
 90,C2,Programación,Estrato,Estrato 1,0,1
 90,C2,Programación,Estrato,Estrato 3,2,1
-0,C1,Ciberseguridad,Edad,14 a 17,0,1
-0,C1,Nube e infraestructura,Edad,18 a 28,1,1
-0,C2,Análisis de datos,Edad,29 a 40,2,1
-0,C2,Inteligencia artificial,Edad,29 a 40,2,1
 1,C1,Análisis de datos,Edad,18 a 28,1,19
 1,C1,Análisis de datos,Edad,29 a 40,2,16
 1,C1,Análisis de datos,Edad,41 a 59,3,3
@@ -1473,7 +1462,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 5,C1,Análisis de datos,Edad,18 a 28,1,59
 5,C1,Análisis de datos,Edad,29 a 40,2,52
 5,C1,Análisis de datos,Edad,41 a 59,3,11
-5,C1,Ciberseguridad,Edad,14 a 17,0,2
+5,C1,Ciberseguridad,Edad,14 a 17,0,3
 5,C1,Ciberseguridad,Edad,18 a 28,1,21
 5,C1,Ciberseguridad,Edad,29 a 40,2,16
 5,C1,Ciberseguridad,Edad,41 a 59,3,5
@@ -1487,7 +1476,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 5,C1,Marketing digital,Edad,18 a 28,1,22
 5,C1,Marketing digital,Edad,29 a 40,2,35
 5,C1,Marketing digital,Edad,41 a 59,3,13
-5,C1,Nube e infraestructura,Edad,18 a 28,1,7
+5,C1,Nube e infraestructura,Edad,18 a 28,1,8
 5,C1,Nube e infraestructura,Edad,29 a 40,2,12
 5,C1,Nube e infraestructura,Edad,41 a 59,3,2
 5,C1,Programación,Edad,14 a 17,0,3
@@ -1496,7 +1485,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 5,C1,Programación,Edad,41 a 59,3,7
 5,C2,Análisis de datos,Edad,14 a 17,0,2
 5,C2,Análisis de datos,Edad,18 a 28,1,25
-5,C2,Análisis de datos,Edad,29 a 40,2,20
+5,C2,Análisis de datos,Edad,29 a 40,2,21
 5,C2,Análisis de datos,Edad,41 a 59,3,5
 5,C2,Ciberseguridad,Edad,14 a 17,0,3
 5,C2,Ciberseguridad,Edad,18 a 28,1,11
@@ -1598,7 +1587,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 7,C2,Ciberseguridad,Edad,60 o más,4,1
 7,C2,Inteligencia artificial,Edad,14 a 17,0,4
 7,C2,Inteligencia artificial,Edad,18 a 28,1,58
-7,C2,Inteligencia artificial,Edad,29 a 40,2,54
+7,C2,Inteligencia artificial,Edad,29 a 40,2,55
 7,C2,Inteligencia artificial,Edad,41 a 59,3,22
 7,C2,Marketing digital,Edad,14 a 17,0,10
 7,C2,Marketing digital,Edad,18 a 28,1,25
@@ -2210,10 +2199,6 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 90,C2,Nube e infraestructura,Edad,29 a 40,2,1
 90,C2,Programación,Edad,14 a 17,0,1
 90,C2,Programación,Edad,29 a 40,2,1
-0,C1,Ciberseguridad,Nivel educativo,Sin dato,5,1
-0,C1,Nube e infraestructura,Nivel educativo,Sin dato,5,1
-0,C2,Análisis de datos,Nivel educativo,Sin dato,5,1
-0,C2,Inteligencia artificial,Nivel educativo,Sin dato,5,1
 1,C1,Análisis de datos,Nivel educativo,Posgrado,4,1
 1,C1,Análisis de datos,Nivel educativo,Profesional,3,6
 1,C1,Análisis de datos,Nivel educativo,Secundaria o media,1,13
@@ -2393,7 +2378,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 5,C1,Ciberseguridad,Nivel educativo,Posgrado,4,2
 5,C1,Ciberseguridad,Nivel educativo,Primaria o menos,0,1
 5,C1,Ciberseguridad,Nivel educativo,Profesional,3,7
-5,C1,Ciberseguridad,Nivel educativo,Secundaria o media,1,14
+5,C1,Ciberseguridad,Nivel educativo,Secundaria o media,1,15
 5,C1,Ciberseguridad,Nivel educativo,Técnico o tecnólogo,2,21
 5,C1,Inteligencia artificial,Nivel educativo,Posgrado,4,20
 5,C1,Inteligencia artificial,Nivel educativo,Primaria o menos,0,1
@@ -2405,7 +2390,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 5,C1,Marketing digital,Nivel educativo,Profesional,3,20
 5,C1,Marketing digital,Nivel educativo,Secundaria o media,1,13
 5,C1,Marketing digital,Nivel educativo,Técnico o tecnólogo,2,35
-5,C1,Nube e infraestructura,Nivel educativo,Profesional,3,11
+5,C1,Nube e infraestructura,Nivel educativo,Profesional,3,12
 5,C1,Nube e infraestructura,Nivel educativo,Secundaria o media,1,2
 5,C1,Nube e infraestructura,Nivel educativo,Técnico o tecnólogo,2,8
 5,C1,Programación,Nivel educativo,Posgrado,4,4
@@ -2415,7 +2400,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 5,C2,Análisis de datos,Nivel educativo,Posgrado,4,1
 5,C2,Análisis de datos,Nivel educativo,Profesional,3,26
 5,C2,Análisis de datos,Nivel educativo,Secundaria o media,1,14
-5,C2,Análisis de datos,Nivel educativo,Técnico o tecnólogo,2,11
+5,C2,Análisis de datos,Nivel educativo,Técnico o tecnólogo,2,12
 5,C2,Ciberseguridad,Nivel educativo,Posgrado,4,2
 5,C2,Ciberseguridad,Nivel educativo,Primaria o menos,0,1
 5,C2,Ciberseguridad,Nivel educativo,Profesional,3,4
@@ -2518,6 +2503,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 7,C2,Inteligencia artificial,Nivel educativo,Posgrado,4,24
 7,C2,Inteligencia artificial,Nivel educativo,Profesional,3,44
 7,C2,Inteligencia artificial,Nivel educativo,Secundaria o media,1,38
+7,C2,Inteligencia artificial,Nivel educativo,Sin dato,5,1
 7,C2,Inteligencia artificial,Nivel educativo,Técnico o tecnólogo,2,32
 7,C2,Marketing digital,Nivel educativo,Primaria o menos,0,2
 7,C2,Marketing digital,Nivel educativo,Profesional,3,12
@@ -3131,10 +3117,6 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 90,C2,Nube e infraestructura,Nivel educativo,Profesional,3,2
 90,C2,Programación,Nivel educativo,Profesional,3,1
 90,C2,Programación,Nivel educativo,Secundaria o media,1,1
-0,C1,Ciberseguridad,Empleado actualmente,Sin dato,2,1
-0,C1,Nube e infraestructura,Empleado actualmente,Sin dato,2,1
-0,C2,Análisis de datos,Empleado actualmente,Sin dato,2,1
-0,C2,Inteligencia artificial,Empleado actualmente,Sin dato,2,1
 1,C1,Análisis de datos,Empleado actualmente,No,1,15
 1,C1,Análisis de datos,Empleado actualmente,Sí,0,23
 1,C1,Ciberseguridad,Empleado actualmente,No,1,9
@@ -3231,17 +3213,17 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 4,C2,Programación,Empleado actualmente,Sí,0,10
 5,C1,Análisis de datos,Empleado actualmente,No,1,50
 5,C1,Análisis de datos,Empleado actualmente,Sí,0,76
-5,C1,Ciberseguridad,Empleado actualmente,No,1,29
+5,C1,Ciberseguridad,Empleado actualmente,No,1,30
 5,C1,Ciberseguridad,Empleado actualmente,Sí,0,16
 5,C1,Inteligencia artificial,Empleado actualmente,No,1,61
 5,C1,Inteligencia artificial,Empleado actualmente,Sí,0,101
 5,C1,Marketing digital,Empleado actualmente,No,1,39
 5,C1,Marketing digital,Empleado actualmente,Sí,0,36
-5,C1,Nube e infraestructura,Empleado actualmente,No,1,6
+5,C1,Nube e infraestructura,Empleado actualmente,No,1,7
 5,C1,Nube e infraestructura,Empleado actualmente,Sí,0,15
 5,C1,Programación,Empleado actualmente,No,1,20
 5,C1,Programación,Empleado actualmente,Sí,0,30
-5,C2,Análisis de datos,Empleado actualmente,No,1,23
+5,C2,Análisis de datos,Empleado actualmente,No,1,24
 5,C2,Análisis de datos,Empleado actualmente,Sí,0,29
 5,C2,Ciberseguridad,Empleado actualmente,No,1,16
 5,C2,Ciberseguridad,Empleado actualmente,Sí,0,7
@@ -3294,6 +3276,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 7,C2,Ciberseguridad,Empleado actualmente,No,1,15
 7,C2,Ciberseguridad,Empleado actualmente,Sí,0,11
 7,C2,Inteligencia artificial,Empleado actualmente,No,1,63
+7,C2,Inteligencia artificial,Empleado actualmente,Sin dato,2,1
 7,C2,Inteligencia artificial,Empleado actualmente,Sí,0,75
 7,C2,Marketing digital,Empleado actualmente,No,1,46
 7,C2,Marketing digital,Empleado actualmente,Sí,0,17
@@ -3613,10 +3596,6 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 90,C2,Nube e infraestructura,Empleado actualmente,Sí,0,2
 90,C2,Programación,Empleado actualmente,No,1,1
 90,C2,Programación,Empleado actualmente,Sí,0,1
-0,C1,Ciberseguridad,Víctima del conflicto,Sin dato,2,1
-0,C1,Nube e infraestructura,Víctima del conflicto,Sin dato,2,1
-0,C2,Análisis de datos,Víctima del conflicto,Sin dato,2,1
-0,C2,Inteligencia artificial,Víctima del conflicto,Sin dato,2,1
 1,C1,Análisis de datos,Víctima del conflicto,No,1,35
 1,C1,Análisis de datos,Víctima del conflicto,Sí,0,3
 1,C1,Ciberseguridad,Víctima del conflicto,No,1,15
@@ -3709,17 +3688,17 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 4,C2,Programación,Víctima del conflicto,Sí,0,2
 5,C1,Análisis de datos,Víctima del conflicto,No,1,113
 5,C1,Análisis de datos,Víctima del conflicto,Sí,0,13
-5,C1,Ciberseguridad,Víctima del conflicto,No,1,36
+5,C1,Ciberseguridad,Víctima del conflicto,No,1,37
 5,C1,Ciberseguridad,Víctima del conflicto,Sí,0,9
 5,C1,Inteligencia artificial,Víctima del conflicto,No,1,144
 5,C1,Inteligencia artificial,Víctima del conflicto,Sí,0,18
 5,C1,Marketing digital,Víctima del conflicto,No,1,68
 5,C1,Marketing digital,Víctima del conflicto,Sí,0,7
-5,C1,Nube e infraestructura,Víctima del conflicto,No,1,19
+5,C1,Nube e infraestructura,Víctima del conflicto,No,1,20
 5,C1,Nube e infraestructura,Víctima del conflicto,Sí,0,2
 5,C1,Programación,Víctima del conflicto,No,1,44
 5,C1,Programación,Víctima del conflicto,Sí,0,6
-5,C2,Análisis de datos,Víctima del conflicto,No,1,48
+5,C2,Análisis de datos,Víctima del conflicto,No,1,49
 5,C2,Análisis de datos,Víctima del conflicto,Sí,0,4
 5,C2,Ciberseguridad,Víctima del conflicto,No,1,22
 5,C2,Ciberseguridad,Víctima del conflicto,Sí,0,1
@@ -3770,6 +3749,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 7,C2,Ciberseguridad,Víctima del conflicto,No,1,21
 7,C2,Ciberseguridad,Víctima del conflicto,Sí,0,5
 7,C2,Inteligencia artificial,Víctima del conflicto,No,1,121
+7,C2,Inteligencia artificial,Víctima del conflicto,Sin dato,2,1
 7,C2,Inteligencia artificial,Víctima del conflicto,Sí,0,17
 7,C2,Marketing digital,Víctima del conflicto,No,1,56
 7,C2,Marketing digital,Víctima del conflicto,Sí,0,7
@@ -4059,10 +4039,6 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 90,C2,Nube e infraestructura,Víctima del conflicto,No,1,2
 90,C2,Programación,Víctima del conflicto,No,1,1
 90,C2,Programación,Víctima del conflicto,Sí,0,1
-0,C1,Ciberseguridad,Persona con discapacidad,Sin dato,2,1
-0,C1,Nube e infraestructura,Persona con discapacidad,Sin dato,2,1
-0,C2,Análisis de datos,Persona con discapacidad,Sin dato,2,1
-0,C2,Inteligencia artificial,Persona con discapacidad,Sin dato,2,1
 1,C1,Análisis de datos,Persona con discapacidad,No,1,38
 1,C1,Ciberseguridad,Persona con discapacidad,No,1,17
 1,C1,Inteligencia artificial,Persona con discapacidad,No,1,42
@@ -4129,17 +4105,17 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 4,C2,Programación,Persona con discapacidad,No,1,23
 5,C1,Análisis de datos,Persona con discapacidad,No,1,124
 5,C1,Análisis de datos,Persona con discapacidad,Sí,0,2
-5,C1,Ciberseguridad,Persona con discapacidad,No,1,43
+5,C1,Ciberseguridad,Persona con discapacidad,No,1,44
 5,C1,Ciberseguridad,Persona con discapacidad,Sí,0,2
 5,C1,Inteligencia artificial,Persona con discapacidad,No,1,158
 5,C1,Inteligencia artificial,Persona con discapacidad,Sí,0,4
 5,C1,Marketing digital,Persona con discapacidad,No,1,74
 5,C1,Marketing digital,Persona con discapacidad,Sí,0,1
-5,C1,Nube e infraestructura,Persona con discapacidad,No,1,20
+5,C1,Nube e infraestructura,Persona con discapacidad,No,1,21
 5,C1,Nube e infraestructura,Persona con discapacidad,Sí,0,1
 5,C1,Programación,Persona con discapacidad,No,1,49
 5,C1,Programación,Persona con discapacidad,Sí,0,1
-5,C2,Análisis de datos,Persona con discapacidad,No,1,51
+5,C2,Análisis de datos,Persona con discapacidad,No,1,52
 5,C2,Análisis de datos,Persona con discapacidad,Sí,0,1
 5,C2,Ciberseguridad,Persona con discapacidad,No,1,23
 5,C2,Inteligencia artificial,Persona con discapacidad,No,1,80
@@ -4180,6 +4156,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 7,C2,Ciberseguridad,Persona con discapacidad,No,1,25
 7,C2,Ciberseguridad,Persona con discapacidad,Sí,0,1
 7,C2,Inteligencia artificial,Persona con discapacidad,No,1,136
+7,C2,Inteligencia artificial,Persona con discapacidad,Sin dato,2,1
 7,C2,Inteligencia artificial,Persona con discapacidad,Sí,0,2
 7,C2,Marketing digital,Persona con discapacidad,No,1,63
 7,C2,Nube e infraestructura,Persona con discapacidad,No,1,19
@@ -4409,10 +4386,6 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 90,C2,Marketing digital,Persona con discapacidad,Sí,0,1
 90,C2,Nube e infraestructura,Persona con discapacidad,No,1,2
 90,C2,Programación,Persona con discapacidad,No,1,2
-0,C1,Ciberseguridad,Cabeza de hogar,Sin dato,2,1
-0,C1,Nube e infraestructura,Cabeza de hogar,Sin dato,2,1
-0,C2,Análisis de datos,Cabeza de hogar,Sin dato,2,1
-0,C2,Inteligencia artificial,Cabeza de hogar,Sin dato,2,1
 1,C1,Análisis de datos,Cabeza de hogar,No,1,24
 1,C1,Análisis de datos,Cabeza de hogar,Sí,0,14
 1,C1,Ciberseguridad,Cabeza de hogar,No,1,12
@@ -4510,17 +4483,17 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 4,C2,Programación,Cabeza de hogar,Sí,0,5
 5,C1,Análisis de datos,Cabeza de hogar,No,1,97
 5,C1,Análisis de datos,Cabeza de hogar,Sí,0,29
-5,C1,Ciberseguridad,Cabeza de hogar,No,1,36
+5,C1,Ciberseguridad,Cabeza de hogar,No,1,37
 5,C1,Ciberseguridad,Cabeza de hogar,Sí,0,9
 5,C1,Inteligencia artificial,Cabeza de hogar,No,1,108
 5,C1,Inteligencia artificial,Cabeza de hogar,Sí,0,54
 5,C1,Marketing digital,Cabeza de hogar,No,1,54
 5,C1,Marketing digital,Cabeza de hogar,Sí,0,21
-5,C1,Nube e infraestructura,Cabeza de hogar,No,1,18
+5,C1,Nube e infraestructura,Cabeza de hogar,No,1,19
 5,C1,Nube e infraestructura,Cabeza de hogar,Sí,0,3
 5,C1,Programación,Cabeza de hogar,No,1,37
 5,C1,Programación,Cabeza de hogar,Sí,0,13
-5,C2,Análisis de datos,Cabeza de hogar,No,1,32
+5,C2,Análisis de datos,Cabeza de hogar,No,1,33
 5,C2,Análisis de datos,Cabeza de hogar,Sí,0,20
 5,C2,Ciberseguridad,Cabeza de hogar,No,1,14
 5,C2,Ciberseguridad,Cabeza de hogar,Sí,0,9
@@ -4573,6 +4546,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 7,C2,Ciberseguridad,Cabeza de hogar,No,1,19
 7,C2,Ciberseguridad,Cabeza de hogar,Sí,0,7
 7,C2,Inteligencia artificial,Cabeza de hogar,No,1,98
+7,C2,Inteligencia artificial,Cabeza de hogar,Sin dato,2,1
 7,C2,Inteligencia artificial,Cabeza de hogar,Sí,0,40
 7,C2,Marketing digital,Cabeza de hogar,No,1,46
 7,C2,Marketing digital,Cabeza de hogar,Sí,0,17
@@ -4893,10 +4867,6 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 90,C2,Nube e infraestructura,Cabeza de hogar,No,1,2
 90,C2,Programación,Cabeza de hogar,No,1,1
 90,C2,Programación,Cabeza de hogar,Sí,0,1
-0,C1,Ciberseguridad,Población migrante,Sin dato,2,1
-0,C1,Nube e infraestructura,Población migrante,Sin dato,2,1
-0,C2,Análisis de datos,Población migrante,Sin dato,2,1
-0,C2,Inteligencia artificial,Población migrante,Sin dato,2,1
 1,C1,Análisis de datos,Población migrante,No,1,38
 1,C1,Ciberseguridad,Población migrante,No,1,17
 1,C1,Inteligencia artificial,Población migrante,No,1,42
@@ -4960,15 +4930,15 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 4,C2,Programación,Población migrante,No,1,23
 5,C1,Análisis de datos,Población migrante,No,1,125
 5,C1,Análisis de datos,Población migrante,Sí,0,1
-5,C1,Ciberseguridad,Población migrante,No,1,44
+5,C1,Ciberseguridad,Población migrante,No,1,45
 5,C1,Ciberseguridad,Población migrante,Sí,0,1
 5,C1,Inteligencia artificial,Población migrante,No,1,161
 5,C1,Inteligencia artificial,Población migrante,Sí,0,1
 5,C1,Marketing digital,Población migrante,No,1,75
-5,C1,Nube e infraestructura,Población migrante,No,1,21
+5,C1,Nube e infraestructura,Población migrante,No,1,22
 5,C1,Programación,Población migrante,No,1,49
 5,C1,Programación,Población migrante,Sí,0,1
-5,C2,Análisis de datos,Población migrante,No,1,52
+5,C2,Análisis de datos,Población migrante,No,1,53
 5,C2,Ciberseguridad,Población migrante,No,1,20
 5,C2,Ciberseguridad,Población migrante,Sí,0,3
 5,C2,Inteligencia artificial,Población migrante,No,1,80
@@ -5004,6 +4974,7 @@ cod,capa,linea,dimension,categoria,orden,estudiantes
 7,C2,Análisis de datos,Población migrante,Sí,0,1
 7,C2,Ciberseguridad,Población migrante,No,1,26
 7,C2,Inteligencia artificial,Población migrante,No,1,138
+7,C2,Inteligencia artificial,Población migrante,Sin dato,2,1
 7,C2,Marketing digital,Población migrante,No,1,63
 7,C2,Nube e infraestructura,Población migrante,No,1,19
 7,C2,Programación,Población migrante,No,1,43

@@ -1,8 +1,4 @@
 cod,capa,linea,barrio,estudiantes
-0,C1,Ciberseguridad,Sin Dato,1
-0,C1,Nube e infraestructura,Sin Dato,1
-0,C2,Análisis de datos,Sin Dato,1
-0,C2,Inteligencia artificial,Sin Dato,1
 1,C1,Análisis de datos,Carpinelo,1
 1,C1,Análisis de datos,Granizal,5
 1,C1,Análisis de datos,La Esperanza No. 2,3
@@ -439,7 +435,7 @@ cod,capa,linea,barrio,estudiantes
 5,C1,Análisis de datos,Tricentenario,14
 5,C1,Ciberseguridad,Alfonso Lopez,4
 5,C1,Ciberseguridad,Belalcazar,1
-5,C1,Ciberseguridad,Boyaca,1
+5,C1,Ciberseguridad,Boyaca,2
 5,C1,Ciberseguridad,Caribe,1
 5,C1,Ciberseguridad,Castilla,18
 5,C1,Ciberseguridad,Florencia,4
@@ -480,7 +476,7 @@ cod,capa,linea,barrio,estudiantes
 5,C1,Nube e infraestructura,Castilla,6
 5,C1,Nube e infraestructura,Florencia,2
 5,C1,Nube e infraestructura,Hector Abad Gomez,1
-5,C1,Nube e infraestructura,Las Brisas,3
+5,C1,Nube e infraestructura,Las Brisas,4
 5,C1,Nube e infraestructura,Tejelo,1
 5,C1,Nube e infraestructura,Toscana,2
 5,C1,Nube e infraestructura,Tricentenario,3
@@ -497,7 +493,7 @@ cod,capa,linea,barrio,estudiantes
 5,C2,Análisis de datos,Alfonso Lopez,4
 5,C2,Análisis de datos,Belalcazar,1
 5,C2,Análisis de datos,Boyaca,6
-5,C2,Análisis de datos,Castilla,18
+5,C2,Análisis de datos,Castilla,19
 5,C2,Análisis de datos,Florencia,7
 5,C2,Análisis de datos,Francisco Antonio Zea,5
 5,C2,Análisis de datos,Girardot,2
@@ -813,6 +809,7 @@ cod,capa,linea,barrio,estudiantes
 7,C2,Inteligencia artificial,Robledo,24
 7,C2,Inteligencia artificial,San German,11
 7,C2,Inteligencia artificial,Santa Margarita,4
+7,C2,Inteligencia artificial,Sin Dato,1
 7,C2,Inteligencia artificial,Villa Flora,10
 7,C2,Marketing digital,Altamira,1
 7,C2,Marketing digital,Aures No. 1,5

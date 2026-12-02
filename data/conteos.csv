@@ -1,8 +1,4 @@
 cod,comuna,tipo,capa,linea,estudiantes
-0,Sin comuna registrada,Sin dato,C1,Ciberseguridad,1
-0,Sin comuna registrada,Sin dato,C1,Nube e infraestructura,1
-0,Sin comuna registrada,Sin dato,C2,Análisis de datos,1
-0,Sin comuna registrada,Sin dato,C2,Inteligencia artificial,1
 1,Popular,Comuna,C1,Análisis de datos,38
 1,Popular,Comuna,C1,Ciberseguridad,17
 1,Popular,Comuna,C1,Inteligencia artificial,43
@@ -52,12 +48,12 @@ cod,comuna,tipo,capa,linea,estudiantes
 4,Aranjuez,Comuna,C2,Nube e infraestructura,10
 4,Aranjuez,Comuna,C2,Programación,23
 5,Castilla,Comuna,C1,Análisis de datos,126
-5,Castilla,Comuna,C1,Ciberseguridad,45
+5,Castilla,Comuna,C1,Ciberseguridad,46
 5,Castilla,Comuna,C1,Inteligencia artificial,162
 5,Castilla,Comuna,C1,Marketing digital,75
-5,Castilla,Comuna,C1,Nube e infraestructura,21
+5,Castilla,Comuna,C1,Nube e infraestructura,22
 5,Castilla,Comuna,C1,Programación,50
-5,Castilla,Comuna,C2,Análisis de datos,52
+5,Castilla,Comuna,C2,Análisis de datos,53
 5,Castilla,Comuna,C2,Ciberseguridad,23
 5,Castilla,Comuna,C2,Inteligencia artificial,80
 5,Castilla,Comuna,C2,Marketing digital,48
@@ -83,7 +79,7 @@ cod,comuna,tipo,capa,linea,estudiantes
 7,Robledo,Comuna,C1,Programación,90
 7,Robledo,Comuna,C2,Análisis de datos,81
 7,Robledo,Comuna,C2,Ciberseguridad,26
-7,Robledo,Comuna,C2,Inteligencia artificial,138
+7,Robledo,Comuna,C2,Inteligencia artificial,139
 7,Robledo,Comuna,C2,Marketing digital,63
 7,Robledo,Comuna,C2,Nube e infraestructura,19
 7,Robledo,Comuna,C2,Programación,43
