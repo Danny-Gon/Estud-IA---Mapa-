@@ -1,4 +1,8 @@
 cod,comuna,tipo,capa,linea,estudiantes
+0,Sin comuna registrada,Sin dato,C1,Ciberseguridad,1
+0,Sin comuna registrada,Sin dato,C1,Nube e infraestructura,1
+0,Sin comuna registrada,Sin dato,C2,Análisis de datos,1
+0,Sin comuna registrada,Sin dato,C2,Inteligencia artificial,1
 1,Popular,Comuna,C1,Análisis de datos,38
 1,Popular,Comuna,C1,Ciberseguridad,17
 1,Popular,Comuna,C1,Inteligencia artificial,43

@@ -2,7 +2,7 @@
 {
   const L = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['$', '']});
   window.emInt = L.format(',d');
-  window.emPct = (v) => (v == null || isNaN(v)) ? '—' : L.format(',.1f')(v).replace(/,0$/, '') + ' %';
+  window.emPct = (v) => (v == null || isNaN(v)) ? '—' : (v > 0 && v < 0.1) ? '< 0,1 %' : L.format(',.1f')(v).replace(/,0$/, '') + ' %';
   window.emOk = (...ids) => ids.every((id) => dash.data(id).status === 'ok');
   window.emFail = (...ids) => ids.some((id) => dash.data(id).status === 'error');
   window.emDash = (el, ...ids) => { el.textContent = emFail(...ids) ? 'No se pudo cargar' : '—'; };
@@ -22,8 +22,8 @@
       }
       const rows = [...m.values()];
       const total = d3.sum(rows, (d) => d.estudiantes);
-      rows.sort((a, b) => b.estudiantes - a.estudiantes || a.cod - b.cod);
-      rows.forEach((d, i) => { d.pct = total ? Math.round(d.estudiantes / total * 1000) / 10 : 0; d.puesto = i + 1; });
+      rows.sort((a, b) => (a.cod === 0) - (b.cod === 0) || b.estudiantes - a.estudiantes || a.cod - b.cod);
+      rows.forEach((d, i) => { d.pct = total ? Math.round(d.estudiantes / total * 1000) / 10 : 0; d.puesto = d.cod === 0 ? null : i + 1; });
       return rows;
     }
   });
@@ -34,9 +34,11 @@
     inputs: ['por_comuna'],
     fn: (porComuna) => {
       const total = d3.sum(porComuna, (d) => d.estudiantes);
-      const top = porComuna[0] || {};
-      const top5 = d3.sum(porComuna.slice(0, 5), (d) => d.estudiantes);
-      return [{total, top_comuna: top.comuna ?? '', top_pct: top.pct ?? 0, top5_pct: total ? Math.round(top5 / total * 1000) / 10 : 0}];
+      const zonas = porComuna.filter((d) => d.cod !== 0);
+      const sin_comuna = total - d3.sum(zonas, (d) => d.estudiantes);
+      const top = zonas[0] || {};
+      const top5 = d3.sum(zonas.slice(0, 5), (d) => d.estudiantes);
+      return [{total, sin_comuna, top_comuna: top.comuna ?? '', top_pct: top.pct ?? 0, top5_pct: total ? Math.round(top5 / total * 1000) / 10 : 0}];
     }
   });
 
@@ -133,6 +135,7 @@
   txt('t_toppct', 'resumen', (r) => emPct(r.top_pct));
   txt('t_top5', 'resumen', (r) => emPct(r.top5_pct));
   txt('t_total', 'resumen', (r) => emInt(r.total));
+  txt('t_sin', 'resumen', (r) => emInt(r.sin_comuna));
   txt('sel_nombre', 'sel', (r) => r.nombre);
   txt('sel_est', 'sel', (r) => emInt(r.estudiantes));
   txt('sel_pct', 'sel', (r) => emPct(r.pct));
@@ -149,7 +152,7 @@
     if (g.status !== 'ok' || c.status !== 'ok' || !g.data || !g.data.features) return emDash(el, 'geo', 'por_comuna');
     const sel = String(dash.params().comuna ?? '');
     const byCod = new Map(c.data.map((d) => [d.cod, d]));
-    const max = d3.max(c.data, (d) => d.estudiantes) || 1;
+    const max = d3.max(c.data.filter((d) => d.cod !== 0), (d) => d.estudiantes) || 1;
     const W = el.clientWidth || 600, H = Math.max(300, Math.min(W * 0.86, 640));
     const proj = d3.geoIdentity().reflectY(true).fitExtent([[6, 6], [W - 6, H - 6]], g.data);
     const path = d3.geoPath(proj);
@@ -231,20 +234,23 @@
     const d = dash.data('por_comuna');
     if (d.status !== 'ok') { el.replaceChildren(); return; }
     const sel = String(dash.params().comuna ?? '');
-    const max = d3.max(d.data, (r) => r.estudiantes) || 1;
+    const max = d3.max(d.data.filter((r) => r.cod !== 0), (r) => r.estudiantes) || 1;
     el.replaceChildren();
     for (const r of d.data) {
+      if (r.cod === 0 && !r.estudiantes) continue;
       const tr = document.createElement('tr'); tr.className = 'em-row' + (String(r.cod) === sel ? ' on' : ''); tr.dataset.key = String(r.cod); tr.tabIndex = 0;
-      const c0 = document.createElement('td'); c0.className = 'n'; c0.textContent = r.puesto;
+      const c0 = document.createElement('td'); c0.className = 'n'; c0.textContent = r.puesto ?? '';
       const c1 = document.createElement('td'); c1.textContent = r.comuna + ' ';
-      const tag = document.createElement('span'); tag.className = 'em-tag'; tag.textContent = r.tipo === 'Corregimiento' ? 'correg.' : 'C' + r.cod; c1.append(tag);
+      const tag = document.createElement('span'); tag.className = 'em-tag'; tag.textContent = r.cod === 0 ? 'fuera del mapa' : r.tipo === 'Corregimiento' ? 'correg.' : 'C' + r.cod; c1.append(tag);
       const c2 = document.createElement('td'); c2.className = 'n'; c2.textContent = emInt(r.estudiantes);
       const c3 = document.createElement('td'); c3.className = 'n'; c3.textContent = emPct(r.pct);
       const c4 = document.createElement('td'); c4.className = 'bar';
       const s = document.createElement('span'); s.style.width = (r.estudiantes / max * 100) + '%'; s.style.background = emFill(r.estudiantes ? 10 + 90 * Math.sqrt(r.estudiantes / max) : 4); c4.append(s);
       tr.append(c0, c1, c2, c3, c4);
-      tr.addEventListener('click', () => emPick(r.cod));
-      tr.addEventListener('keydown', (e) => { if (e.key === 'Enter') emPick(r.cod); });
+      if (r.cod !== 0) {
+        tr.addEventListener('click', () => emPick(r.cod));
+        tr.addEventListener('keydown', (e) => { if (e.key === 'Enter') emPick(r.cod); });
+      } else { tr.className = ''; tr.tabIndex = -1; }
       el.append(tr);
     }
   });

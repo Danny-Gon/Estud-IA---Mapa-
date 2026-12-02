@@ -101,7 +101,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.55 va
 <div class="em">
   <header id="encabezado">
     <h1 class="em-title">¿Dónde viven los estudiantes de Estud-IA?</h1>
-    <p class="em-lead"><b data-draw="t_top" data-source="resumen" data-field="top_comuna" data-row="0">—</b> es la zona con más estudiantes participantes (<b data-draw="t_toppct" data-source="resumen" data-field="top_pct" data-row="0">—</b> del total), y las cinco zonas con más participantes reúnen <b data-draw="t_top5" data-source="resumen" data-field="top5_pct" data-row="0">—</b> de los <b data-draw="t_total" data-source="resumen" data-field="total" data-row="0">—</b> estudiantes con comuna de residencia registrada.</p>
+    <p class="em-lead"><b data-draw="t_top" data-source="resumen" data-field="top_comuna" data-row="0">—</b> es la zona con más estudiantes participantes (<b data-draw="t_toppct" data-source="resumen" data-field="top_pct" data-row="0">—</b> del total), y las cinco zonas con más participantes reúnen <b data-draw="t_top5" data-source="resumen" data-field="top5_pct" data-row="0">—</b> de los <b data-draw="t_total" data-source="resumen" data-field="total" data-row="0">—</b> estudiantes (<b data-draw="t_sin" data-source="resumen" data-field="sin_comuna" data-row="0">—</b> sin comuna de residencia registrada).</p>
     <p class="em-muted" data-draw="filtro">—</p>
   </header>
 
@@ -208,7 +208,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.55 va
 
   <details id="notas">
     <summary>Fuente y notas de lectura</summary>
-    <p>Datos: caracterización de 10.467 estudiantes de Estud-IA, cruzada con el formulario de inscripción (campos 3.3 Comuna y 3.4 Barrio). Se excluyen 4 registros sin comuna de residencia. Todos los conteos están agregados; el tablero no contiene datos personales.</p>
+    <p>Datos: caracterización de 10.467 estudiantes de Estud-IA, cruzada con el formulario de inscripción (campos 3.3 Comuna y 3.4 Barrio). Los 4 estudiantes que no cruzan con la inscripción no tienen comuna registrada: cuentan en el total y en los perfiles de toda la ciudad, pero no aparecen en el mapa. Todos los conteos están agregados; el tablero no contiene datos personales.</p>
     <p>Límites: capa oficial «Comunas y Corregimientos» del Departamento Administrativo de Planeación, Alcaldía de Medellín (GeoMedellín), simplificada para la web. Licencia CC BY-SA según el catálogo geográfico.</p>
     <p>El mapa muestra cantidad de estudiantes, no tasa por habitante: comunas más pobladas tienden a tener más participantes. Los rangos de edad separan el grupo de 18 a 28 años, que corresponde a la población joven según la Ley 1622 de 2013. Los porcentajes del perfil se calculan sobre los estudiantes de la selección.</p>
   </details>

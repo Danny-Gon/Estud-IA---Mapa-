@@ -19,6 +19,7 @@ NOMBRE = {
     10: 'La Candelaria', 11: 'Laureles-Estadio', 12: 'La América', 13: 'San Javier',
     14: 'El Poblado', 15: 'Guayabal', 16: 'Belén', 50: 'San Sebastián de Palmitas',
     60: 'San Cristóbal', 70: 'Altavista', 80: 'San Antonio de Prado', 90: 'Santa Elena',
+    0: 'Sin comuna registrada',
 }
 LINEA = {
     'INTELIGENCIA ARTIFICIAL': 'Inteligencia artificial', 'ANALISIS DE DATOS': 'Análisis de datos',
@@ -28,10 +29,11 @@ LINEA = {
 
 df = pd.read_excel(xlsx)
 total_reg = len(df)
-df = df[df['Inscripción - 3.3 Comuna'].notna()].copy()
+sin_comuna = df['Inscripción - 3.3 Comuna'].isna()
 df['cod'] = df['Inscripción - 3.3 Comuna'].str.strip().map(COD)
-assert df['cod'].notna().all(), df.loc[df['cod'].isna(), 'Inscripción - 3.3 Comuna'].unique()
-df['cod'] = df['cod'].astype(int)
+assert df.loc[~sin_comuna, 'cod'].notna().all(), df.loc[~sin_comuna & df['cod'].isna(), 'Inscripción - 3.3 Comuna'].unique()
+# Estudiantes que no cruzan con la inscripción: cuentan en el total con código 0, sin polígono en el mapa.
+df['cod'] = df['cod'].fillna(0).astype(int)
 df['capa'] = df['Capa']
 df['linea'] = df['Línea de formación'].map(LINEA)
 assert df['linea'].notna().all()
@@ -68,7 +70,7 @@ dims = {
 # conteos
 c = df.groupby(['cod', 'capa', 'linea']).size().reset_index(name='estudiantes')
 c['comuna'] = c['cod'].map(NOMBRE)
-c['tipo'] = c['cod'].map(lambda k: 'Comuna' if k < 50 else 'Corregimiento')
+c['tipo'] = c['cod'].map(lambda k: 'Sin dato' if k == 0 else ('Comuna' if k < 50 else 'Corregimiento'))
 c[['cod', 'comuna', 'tipo', 'capa', 'linea', 'estudiantes']].to_csv(f'{out}/conteos.csv', index=False)
 
 # perfil
@@ -95,12 +97,13 @@ b.to_csv(f'{out}/barrios.csv', index=False)
 
 # geojson con nombre
 g = json.load(open(geo_in))
+g['features'] = [f for f in g['features'] if int(f['properties'].get('cod', f['properties'].get('comuna'))) != 0]
 for f in g['features']:
     props = f['properties']
     k = int(props.get('cod', props.get('comuna')))
     f['properties'] = {'cod': k, 'nombre': NOMBRE[k]}
 json.dump(g, open(f'{out}/comunas.geojson', 'w'), separators=(',', ':'))
 
-print('registros', total_reg, 'con comuna', len(df), 'sin comuna', total_reg - len(df))
+print('registros', total_reg, 'agregados', len(df), 'sin comuna', int(sin_comuna.sum()))
 print('conteos', len(c), 'perfil', len(p), 'barrios', len(b))
 print(df.groupby('cod').size().sort_values(ascending=False).head(5).to_string())

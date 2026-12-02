@@ -40,5 +40,5 @@ python -m http.server 8000   # y abrir http://localhost:8000
 (Abrir `index.html` con doble clic no funciona: el navegador bloquea la carga de `data/` desde archivo.)
 
 ## Fuentes
-- Datos: caracterización de 10.467 estudiantes de Estud-IA cruzada con el formulario de inscripción (campos 3.3 Comuna y 3.4 Barrio). 4 registros sin comuna quedan por fuera.
+- Datos: caracterización de 10.467 estudiantes de Estud-IA cruzada con el formulario de inscripción (campos 3.3 Comuna y 3.4 Barrio). 4 estudiantes sin comuna registrada (no cruzan con la inscripción) cuentan en el total pero no aparecen en el mapa.
 - Límites: capa «Comunas y Corregimientos», Departamento Administrativo de Planeación, Alcaldía de Medellín (GeoMedellín), CC BY-SA, simplificada para la web.
